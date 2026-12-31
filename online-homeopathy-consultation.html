@@ -1,0 +1,633 @@
+<!doctype html>
+<html class="no-js" lang="en">
+
+<head>
+    <!-- Replaces Modernizr (8.4 KB), whose only remaining job here was dropping
+         .no-js. owl.carousel.min.css keys `.no-js .owl-carousel{display:block}`
+         off it so carousels stay visible without JS. Must stay inline and
+         non-deferred so the class is gone before first paint. -->
+    <script>document.documentElement.className=document.documentElement.className.replace(/\bno-js\b/,'js')</script>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+<title>Online Homeopathy Consultation in India | HomoeoKure™</title>
+
+<meta name="description" content="Consult a HomoeoKure homeopathic doctor online from anywhere in India. Free first consult by phone or video. Medicines delivered to your door. 8 Lakh+ treated.">
+<meta name="keywords" content="online homeopathic treatment, online homeopathy consultation, online homeopathic doctor, homeopathy doctor online, online homeopathic clinic, homeopathic online doctor, homeopathy consultant online, best online homeopathic treatment, online homeopathy treatment india, homeopathic medicine home delivery">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="/online-homeopathy-consultation" />
+<meta name="geo.region" content="IN">
+<meta name="geo.placename" content="India">
+
+<meta property="og:title" content="Online Homeopathy Consultation in India | HomoeoKure™" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="/online-homeopathy-consultation" />
+<meta property="og:image" content="/assets/original-site/img-about-homoeokure-panki-clinic.webp" />
+<meta property="og:description" content="Consult a HomoeoKure homeopathic doctor online from anywhere in India. Free first consult by phone or video. Medicines delivered to your door. 8 Lakh+ treated." />
+<meta property="og:locale" content="en_IN" />
+<meta property="og:site_name" content="HomoeoKure Homeopathy" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Online Homeopathy Consultation in India | HomoeoKure™" />
+<meta name="twitter:description" content="Free first consultation by phone or video. Medicines delivered pan-India." />
+<meta name="twitter:image" content="/assets/original-site/img-about-homoeokure-panki-clinic.webp" />
+
+
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <link rel="preconnect" href="https://connect.facebook.net">
+    <link rel="icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+
+    <!-- Critical CSS: one concatenated file (Bootstrap + FA + site + header +
+         footer) plus self-hosted Lato. Six render-blocking stylesheets used to
+         serialize on mobile 4G; this is one round-trip. Font Awesome stays in
+         the blocking bundle because header icons paint above the fold. -->
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/lato-latin-400.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/fontawesome-webfont.woff2?v=4.7.0" crossorigin>
+    <link rel="stylesheet" href="/css/app.min.css">
+
+    <!-- Non-critical CSS (async preload). slicknav only styles the mobile menu
+         that jquery.slicknav builds on DOM ready, so it cannot affect first paint. -->
+    <link rel="preload" as="style" href="/css/slicknav.css" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="/css/owl.carousel.min.css" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+    <link rel="stylesheet" href="/css/slicknav.css">
+    <link rel="stylesheet" href="/css/owl.carousel.min.css">
+    </noscript>
+
+    <!-- JS: everything deferred, including jQuery.
+         Page scripts run at parse time and call $(document).ready(...) before
+         jQuery exists, so this shim queues those callbacks; jq-ready-flush.js
+         hands them to the real jQuery immediately after it loads. Keep the
+         shim before, and the flush directly after, the jQuery tag. -->
+    <script>
+    (function (w) {
+        var q = w.__jqReadyQueue = [];
+        function shim() {
+            return { ready: function (fn) { if (typeof fn === 'function') { q.push(fn); } return this; } };
+        }
+        w.$ = w.jQuery = shim;
+    })(window);
+    </script>
+    <script defer src="/js/app.min.js"></script>
+
+<script>
+  function trackMyCustomEvent() {
+    if (typeof gtag === 'function') {
+      gtag('event', 'FORMFILLED', {
+        event_category: 'custom_category',
+        event_label: 'custom_label',
+        value: 42
+      });
+    }
+  }
+</script>
+
+<!-- Facebook Pixel Code — Meta base snippet: https://developers.facebook.com/documentation/meta-pixel/get-started -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '224103149186904');
+  fbq('init', '839691716824476');
+  fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt=""
+  src="https://www.facebook.com/tr?id=224103149186904&ev=PageView&noscript=1"
+/></noscript>
+<noscript><img height="1" width="1" style="display:none" alt=""
+  src="https://www.facebook.com/tr?id=839691716824476&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Facebook Pixel Code -->
+
+
+<!-- Universal Analytics (UA-36522454-2) removed: UA stopped processing hits
+     in July 2023, so gtag.js was ~100 KB of dead JavaScript on every page.
+     Analytics run through GTM below. gtag() is kept as a thin dataLayer
+     shim so trackMyCustomEvent() and any page-level gtag('event', ...) calls
+     still reach GTM. -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MHD67TK');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Microsoft Clarity (o9nzt5hnqk) removed 2026-09-06 to cut third-party JS. -->
+
+</head>
+
+<body class="wc-body">
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MHD67TK"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+    <!-- header-start -->
+    <header class="wc-header">
+      <div class="header-area">
+        <div id="sticky-header" class="main-header-area">
+          <div class="container">
+            <div class="row align-items-center wc-header__row">
+              <div class="col-auto wc-header__brand-col">
+                <a class="wc-header__logo" href="/index.html">
+                  <img src="/img/logo.png" alt="HomoeoKure Homeopathy Logo" width="200" height="30">
+                </a>
+              </div>
+              <div class="col-lg d-none d-lg-block">
+                <div class="main-menu">
+                  <nav aria-label="Primary">
+                    <ul id="navigation">
+                      <li><a href="/index.html">Home</a></li>
+                      <li><a href="/homeopathy-departments">Diseases</a></li>
+                      <li><a href="/reviews">Reviews</a></li>
+                                            <li><a href="/blog">Blog</a></li>
+                                            <li><a href="#">About <span class="wc-header__caret" aria-hidden="true"></span></a>
+                        <ul class="submenu">
+                          <li><a href="/management">Management</a></li>
+                                                    <li><a href="/doctors">Doctors</a></li>
+                                                    <li><a href="/about">About Us</a></li>
+                        </ul>
+                      </li>
+                      <li><a href="/contact">Contact</a></li>
+                    </ul>
+                  </nav>
+                </div>
+              </div>
+              <div class="col-auto wc-header__actions-col d-lg-none">
+                <div class="Appointment wc-header__actions">
+                  <div class="mobile_menu d-block d-lg-none"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- header-end -->
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "MedicalWebPage",
+ "name": "Online Homeopathy Consultation in India",
+ "url": "/online-homeopathy-consultation",
+ "inLanguage": "en",
+ "lastReviewed": "2026-07-27",
+ "about": {
+   "@type": "MedicalTherapy",
+   "name": "Online Homeopathic Consultation and Treatment",
+   "description": "Remote homeopathic consultation by phone or video with a BHMS-qualified physician, followed by an individualised prescription and courier delivery of medicines anywhere in India."
+ },
+ "publisher": {
+   "@type": "MedicalClinic",
+   "name": "HomoeoKure Homeopathy",
+   "url": "/",
+   "telephone": "+91-7905136461",
+   "priceRange": "₹1800 - ₹5000",
+   "medicalSpecialty": "Homeopathic",
+   "areaServed": { "@type": "Country", "name": "India" },
+   "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "3/84, F Block, Panki",
+     "addressLocality": "Kanpur",
+     "addressRegion": "Uttar Pradesh",
+     "postalCode": "208020",
+     "addressCountry": "IN"
+   }
+ },
+ "breadcrumb": {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+     { "@type": "ListItem", "position": 1, "name": "Home", "item": "/" },
+     { "@type": "ListItem", "position": 2, "name": "Online Homeopathy Consultation", "item": "/online-homeopathy-consultation" }
+   ]
+ }
+}
+</script>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "HowTo",
+ "name": "How to book an online homeopathy consultation with HomoeoKure",
+ "totalTime": "PT10M",
+ "estimatedCost": { "@type": "MonetaryAmount", "currency": "INR", "value": "0" },
+ "step": [
+   { "@type": "HowToStep", "position": 1, "name": "Share your complaint", "text": "Fill the appointment form or call +91-7905136461 with your main complaint, age and city. It takes about two minutes." },
+   { "@type": "HowToStep", "position": 2, "name": "Get matched to a specialist", "text": "Our team assigns you the HomoeoKure doctor who treats your condition — piles, skin, gynecology, orthopaedics, men's health or digestive care — and books a call slot." },
+   { "@type": "HowToStep", "position": 3, "name": "Consult by phone or video", "text": "The doctor takes a detailed case history, reviews any reports you send on WhatsApp, and explains the treatment plan, duration and cost. The first consultation is free." },
+   { "@type": "HowToStep", "position": 4, "name": "Receive medicines at home", "text": "Your individualised medicine kit is dispatched by courier to your address anywhere in India, and you are given a tracking number." },
+   { "@type": "HowToStep", "position": 5, "name": "Follow up monthly", "text": "A follow-up call every month lets the doctor track progress and revise the prescription. Refills are couriered the same way." }
+ ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Is online homeopathy consultation as effective as visiting a clinic?",
+   "acceptedAnswer": { "@type": "Answer", "text": "For most chronic conditions, yes. Homeopathic prescribing depends far more on a detailed case history — your symptoms, their pattern, triggers, sleep, appetite, temperament and medical history — than on physical examination. That entire process works over a phone or video call. Conditions that genuinely need a physical examination, such as an unexamined lump, an active fistula tract or an acute abdomen, are the exception; in those cases the doctor will tell you honestly that you should be seen in person." }
+  },
+  {
+   "@type": "Question",
+   "name": "How much does an online homeopathy consultation cost?",
+   "acceptedAnswer": { "@type": "Answer", "text": "Your first consultation with HomoeoKure is free. Treatment courses start from ₹1,800 for a monthly medicine kit, including courier delivery within India. The doctor tells you the full course cost during the first call, before you commit to anything, and follow-up consultations during an active course are not charged separately." }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I get the medicines if I live outside Kanpur?",
+   "acceptedAnswer": { "@type": "Answer", "text": "Medicines are dispensed at the Kanpur pharmacy and couriered to your address anywhere in India. You receive a tracking number, and dosage instructions are included in the kit and explained again over the phone." }
+  },
+  {
+   "@type": "Question",
+   "name": "What should I keep ready before the consultation call?",
+   "acceptedAnswer": { "@type": "Answer", "text": "Keep any recent test reports handy — ultrasound, blood work, biopsy or X-ray — along with a list of medicines you currently take and roughly when your complaint started. Reports can be sent on WhatsApp before the call. Photographs help greatly for skin and hair conditions." }
+  },
+  {
+   "@type": "Question",
+   "name": "Which languages are consultations available in?",
+   "acceptedAnswer": { "@type": "Answer", "text": "Consultations are available in Hindi and English, and several HomoeoKure doctors also consult in Bhojpuri and Awadhi. Tell us your preferred language when you book and we will match you accordingly." }
+  },
+  {
+   "@type": "Question",
+   "name": "Can homeopathy be taken alongside my allopathic medicines?",
+   "acceptedAnswer": { "@type": "Answer", "text": "Yes. Homeopathic medicines do not interact with allopathic drugs, so patients on treatment for diabetes, blood pressure, thyroid or heart conditions can continue those safely. Never stop a prescribed allopathic medicine on your own — tell the homeopathic doctor everything you take, and any tapering is decided together with your treating physician." }
+  }
+ ]
+}
+</script>
+
+<style>
+.oc{--oc-blue:#1565c0;--oc-dark:#12263f;--oc-muted:#5a6b7d;--oc-line:#e3ebf2;color:var(--oc-dark)}
+.oc__wrap{max-width:1080px;margin:0 auto;padding:0 15px}
+.oc__hero{background:linear-gradient(135deg,#eef4fc 0%,#f2f9f4 100%);padding:3rem 0 2.5rem}
+.oc h1{font-size:2.05rem;line-height:1.3;font-weight:700;margin:0 0 .9rem}
+.oc__lede{font-size:1.05rem;line-height:1.8;color:var(--oc-muted);max-width:790px;margin:0 0 1.5rem}
+.oc__cta{display:inline-block;background:var(--oc-blue);color:#fff;padding:.85rem 1.7rem;border-radius:6px;text-decoration:none;font-weight:600;margin:0 .6rem .6rem 0}
+.oc__cta:hover{background:#0f4e96;color:#fff;text-decoration:none}
+.oc__cta--ghost{background:#fff;color:var(--oc-dark);border:1px solid var(--oc-line)}
+.oc__cta--ghost:hover{background:#f6f9fc;color:var(--oc-dark)}
+.oc section{padding:2.5rem 0}
+.oc h2{font-size:1.55rem;font-weight:700;margin:0 0 .8rem}
+.oc h3{font-size:1.1rem;font-weight:700;margin:0 0 .4rem}
+.oc p{line-height:1.8;color:var(--oc-muted);margin:0 0 1rem}
+.oc ul.oc__bullets{color:var(--oc-muted);line-height:1.9;padding-left:1.2rem;margin:0 0 1rem}
+.oc__alt{background:#f6f9fc}
+.oc__steps{list-style:none;counter-reset:s;padding:0;margin:1.5rem 0 0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.oc__steps li{counter-increment:s;background:#fff;border:1px solid var(--oc-line);border-radius:10px;padding:1.2rem;position:relative}
+.oc__steps li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--oc-blue);color:#fff;font-weight:700;font-size:.95rem;margin-bottom:.7rem}
+.oc__steps p{font-size:.92rem;margin:0}
+.oc__grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));margin-top:1.4rem}
+.oc__card{background:#fff;border:1px solid var(--oc-line);border-radius:10px;padding:1.2rem}
+.oc__card p{font-size:.92rem;margin:0}
+.oc__card a{color:var(--oc-blue);font-weight:600;text-decoration:none;font-size:.9rem}
+.oc__faq{border:1px solid var(--oc-line);border-radius:10px;background:#fff;padding:1.1rem 1.3rem;margin-bottom:.7rem}
+.oc__faq h3{margin-bottom:.45rem}
+.oc__faq p{margin:0;font-size:.94rem}
+.oc__note{background:#fff8e1;border-left:4px solid #ffa000;padding:1rem 1.2rem;border-radius:0 8px 8px 0;margin:1.5rem 0}
+.oc__note p{margin:0;color:#6d4c00;font-size:.93rem}
+@media(max-width:600px){.oc h1{font-size:1.55rem}.oc h2{font-size:1.28rem}}
+</style>
+
+<main class="oc">
+
+  <div class="oc__hero">
+    <div class="oc__wrap">
+      <h1>Online Homeopathy Consultation — Anywhere in India</h1>
+      <p class="oc__lede">
+        You don't have to live in Kanpur to be treated at HomoeoKure™. Consult a BHMS-qualified
+        homeopathic doctor by phone or video, get an individualised prescription, and have your
+        medicines couriered to your door. Over 8 Lakh patients treated, rated 4.6★ by
+        12,000+ patients. <strong>Your first consultation is free.</strong>
+      </p>
+      <a class="oc__cta" href="#lead-form">Book a Free Online Consultation</a>
+      <a class="oc__cta oc__cta--ghost" href="tel:+917905136461">Call +91 79051 36461</a>
+    </div>
+  </div>
+
+  <section>
+    <div class="oc__wrap">
+      <h2>How it works</h2>
+      <p>Five steps, from your first message to medicines in your hand.</p>
+      <ol class="oc__steps">
+        <li>
+          <h3>Share your complaint</h3>
+          <p>Fill the appointment form or call us with your main complaint, age and city. Takes about two minutes.</p>
+        </li>
+        <li>
+          <h3>Get matched to a specialist</h3>
+          <p>You're assigned the doctor who treats your condition daily — not a generalist — and given a call slot.</p>
+        </li>
+        <li>
+          <h3>Consult by phone or video</h3>
+          <p>A detailed case history, review of your reports, and a clear plan with duration and cost. Free.</p>
+        </li>
+        <li>
+          <h3>Medicines reach your door</h3>
+          <p>Your kit is couriered to your address anywhere in India, with a tracking number to follow it.</p>
+        </li>
+        <li>
+          <h3>Monthly follow-up</h3>
+          <p>A call each month to track progress and revise the prescription. Refills are couriered the same way.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="oc__alt">
+    <div class="oc__wrap">
+      <h2>Does online homeopathy actually work?</h2>
+      <p>
+        It's a fair question, and the honest answer depends on what's wrong with you.
+      </p>
+      <p>
+        Homeopathic prescribing rests far more on the <strong>case history</strong> than on physical
+        examination. What the doctor needs to know is the character of your symptoms — when they
+        worsen, what relieves them, how you sleep, your appetite, your temperament, your family
+        history. That entire process happens through conversation, which is why it transfers to a
+        phone or video call almost without loss. A well-taken remote history is considerably more
+        useful than a rushed three-minute visit in a crowded OPD.
+      </p>
+      <p>
+        Where remote consultation falls short is anything needing hands or eyes on the body: an
+        unexamined lump, an active fistula tract that needs probing, a suspected acute abdomen, or
+        a skin lesion where a biopsy is warranted. In those cases our doctors will tell you plainly
+        that you should be examined in person — locally, if travelling to Kanpur isn't practical.
+      </p>
+      <div class="oc__note">
+        <p><strong>We will say no when we should.</strong> Online homeopathy is not a substitute for emergency care. Chest pain, severe bleeding, breathing difficulty, sudden weakness on one side, or a high fever with confusion need a hospital, not a consultation call.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="oc__wrap">
+      <h2>Conditions we commonly treat online</h2>
+      <p>Chronic, long-running conditions suit remote homeopathic care particularly well, because progress is measured over months rather than minutes.</p>
+      <div class="oc__grid">
+        <div class="oc__card">
+          <h3>Skin &amp; hair</h3>
+          <p>Photographs sent over WhatsApp make these among the easiest conditions to manage remotely.</p>
+          <p style="margin-top:.6rem"><a href="/psoriasis-homeopathy">Psoriasis</a> · <a href="/eczema-homeopathy">Eczema</a> · <a href="/vitiligo-leucoderma-homeopathy">Vitiligo</a> · <a href="/hair-fall-homeopathy">Hair fall</a></p>
+        </div>
+        <div class="oc__card">
+          <h3>Gynecology</h3>
+          <p>Hormonal and menstrual conditions tracked through cycle diaries and periodic scans.</p>
+          <p style="margin-top:.6rem"><a href="/pcos-pcod-homeopathy">PCOS/PCOD</a> · <a href="/hi/uterine-fibroid-homeopathy">Uterine fibroid</a> · <a href="/irregular-periods-homeopathy">Irregular periods</a></p>
+        </div>
+        <div class="oc__card">
+          <h3>Men's health</h3>
+          <p>Consultations many patients prefer to have privately, from home.</p>
+          <p style="margin-top:.6rem"><a href="/erectile-dysfunction-homeopathy">ED</a> · <a href="/premature-ejaculation-homeopathy">PE</a> · <a href="/low-sperm-count-homeopathy">Low sperm count</a></p>
+        </div>
+        <div class="oc__card">
+          <h3>Digestive &amp; liver</h3>
+          <p>Symptom diaries and existing endoscopy or scan reports guide the prescription.</p>
+          <p style="margin-top:.6rem"><a href="/gerd-acid-reflux-homeopathy">GERD</a> · <a href="/ibs-homeopathy">IBS</a> · <a href="/fatty-liver-homeopathy">Fatty liver</a> · <a href="/chronic-constipation-homeopathy">Constipation</a></p>
+        </div>
+        <div class="oc__card">
+          <h3>Joints &amp; spine</h3>
+          <p>Managed remotely using your existing X-ray or MRI reports and a pain diary.</p>
+          <p style="margin-top:.6rem"><a href="/arthritis-homeopathy">Arthritis</a> · <a href="/fibromyalgia-homeopathy">Fibromyalgia</a> · <a href="/hi/arthritis-sciatica">Sciatica</a></p>
+        </div>
+        <div class="oc__card">
+          <h3>Piles, fissure &amp; fistula</h3>
+          <p>Early-grade piles and fissures respond well remotely; fistula usually needs one in-person assessment first.</p>
+          <p style="margin-top:.6rem"><a href="/piles-homeopathy">Piles</a> · <a href="/fissure-homeopathy">Fissure</a> · <a href="/fistula-homeopathy">Fistula</a></p>
+        </div>
+      </div>
+      <p style="margin-top:1.5rem"><a class="oc__cta oc__cta--ghost" href="/homeopathy-departments">Browse all 49 conditions →</a></p>
+    </div>
+  </section>
+
+  <section class="oc__alt">
+    <div class="oc__wrap">
+      <h2>What to keep ready before your call</h2>
+      <ul class="oc__bullets">
+        <li>Any recent test reports — ultrasound, blood work, biopsy, X-ray or MRI</li>
+        <li>A list of medicines you currently take, including supplements</li>
+        <li>Roughly when the complaint started and how it has changed since</li>
+        <li>What makes it better or worse — time of day, food, weather, stress</li>
+        <li>For skin and hair conditions: clear photographs in daylight</li>
+        <li>Any past treatment you've tried and how your body responded to it</li>
+      </ul>
+      <p>Reports and photographs can be sent on WhatsApp before the call so the doctor has read them in advance.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="oc__wrap">
+      <h2>Frequently asked questions</h2>
+
+      <div class="oc__faq">
+        <h3>Is online homeopathy consultation as effective as visiting a clinic?</h3>
+        <p>For most chronic conditions, yes — homeopathic prescribing depends far more on a detailed case history than on physical examination, and that transfers well to a call. Conditions that genuinely need hands-on examination, such as an unexamined lump, an active fistula tract or an acute abdomen, are the exception, and the doctor will tell you honestly if you need to be seen in person.</p>
+      </div>
+
+      <div class="oc__faq">
+        <h3>How much does an online homeopathy consultation cost?</h3>
+        <p>The first consultation is free. Treatment courses start from ₹1,800 for a monthly medicine kit including courier delivery within India. You're told the full course cost during the first call, before committing, and follow-ups during an active course are not charged separately.</p>
+      </div>
+
+      <div class="oc__faq">
+        <h3>How do I get the medicines if I live outside Kanpur?</h3>
+        <p>Medicines are dispensed at the Kanpur pharmacy and couriered anywhere in India, with a tracking number. Dosage instructions are included in the kit and explained again over the phone.</p>
+      </div>
+
+      <div class="oc__faq">
+        <h3>Which languages are consultations available in?</h3>
+        <p>Hindi and English, with several doctors also consulting in Bhojpuri and Awadhi. Mention your preferred language when booking.</p>
+      </div>
+
+      <div class="oc__faq">
+        <h3>Can I take homeopathy alongside my allopathic medicines?</h3>
+        <p>Yes — homeopathic medicines don't interact with allopathic drugs, so treatment for diabetes, blood pressure, thyroid or heart conditions can continue safely. Never stop a prescribed allopathic medicine on your own; tell the homeopathic doctor everything you take, and any tapering is decided together with your treating physician.</p>
+      </div>
+
+      <div class="oc__faq">
+        <h3>Would you rather I visited in person?</h3>
+        <p>If you can reach Kanpur comfortably, an in-person first consultation at our <a href="/homeopathic-doctor-kanpur">Panki clinic</a> is marginally better for the initial assessment — after which follow-ups can happen online. If travelling is difficult, a remote consultation is a genuinely good option, not a compromise we're talking you into.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="oc__alt">
+    <div class="oc__wrap" style="text-align:center">
+      <h2>Start with a free consultation</h2>
+      <p style="max-width:620px;margin:0 auto 1.5rem">
+        Tell us what's troubling you. We'll match you with the right specialist, and you'll know
+        the plan, the timeline and the cost before you spend anything.
+      </p>
+      <a class="oc__cta" href="#lead-form">Book Your Free Consultation</a>
+      <a class="oc__cta oc__cta--ghost" href="/reviews">Read 12,000+ patient reviews</a>
+    </div>
+  </section>
+
+</main>
+
+
+
+<footer class="footer wc-footer" role="contentinfo">
+  <div class="wc-footer__inner">
+    <nav class="wc-footer__grid" aria-label="Footer">
+
+      <div class="wc-footer__col wc-footer__col--brand">
+        <button type="button" class="wc-footer__toggle" aria-expanded="true">HomoeoKure™</button>
+        <div class="wc-footer__panel">
+          <h3 class="wc-footer__col-title">HomoeoKure™ Homeopathy</h3>
+          <p class="wc-footer__brand-text">
+            Trusted homeopathy clinics in Kanpur and Noida offering in-clinic and online treatment for piles, arthritis, skin, thyroid, PCOD and chronic illnesses across India.
+          </p>
+          <ul class="wc-footer__contact">
+            <li>
+              <a href="/contact" target="_blank" rel="noopener noreferrer">
+                <i class="fa fa-map-marker" aria-hidden="true"></i> Kanpur &amp; Noida · HQ: 3/84 F Block, Panki, Kanpur, UP 208020
+              </a>
+            </li>
+            <li class="wc-footer__hours">
+              <i class="fa fa-clock-o" aria-hidden="true"></i> Tue–Sun · 10 AM – 9 PM (Mon closed)
+            </li>
+            <li>
+              <a href="tel:7905136461">
+                <i class="fa fa-phone" aria-hidden="true"></i> +91 7905136461              </a>
+            </li>
+            <li>
+              <a href="/contact">
+                <i class="fa fa-envelope" aria-hidden="true"></i> info@homoeokure.in
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="wc-footer__col">
+        <button type="button" class="wc-footer__toggle" aria-expanded="false">Treatments</button>
+        <h3 class="wc-footer__col-title">Treatments</h3>
+        <div class="wc-footer__panel">
+          <ul class="wc-footer__links">
+                        <li><a href="/arthritis-homeopathy">Joint &amp; Arthritis</a></li>
+                        <li><a href="/pcos-pcod-homeopathy">Women's Health / PCOD</a></li>
+                        <li><a href="/erectile-dysfunction-homeopathy">Men's Health</a></li>
+                        <li><a href="/piles-homeopathy">Piles, Fissure &amp; Fistula</a></li>
+                        <li><a href="/gastric-troubles-homeopathy">Digestive &amp; Liver</a></li>
+                        <li><a href="/kidney-stone-homeopathy">Kidney &amp; Urinary</a></li>
+                        <li><a href="/hi/migraine">Migraine &amp; Headache</a></li>
+                        <li><a href="/anxiety_diseases">Brain &amp; Mental Wellness</a></li>
+                        <li><a href="/eczema-homeopathy">Skin &amp; Hair</a></li>
+                        <li><a href="/hi/allergic-rhinitis">Allergy &amp; Respiratory</a></li>
+                        <li><a href="/homeopathy-departments">All Conditions We Treat</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="wc-footer__col">
+        <button type="button" class="wc-footer__toggle" aria-expanded="false">Company</button>
+        <h3 class="wc-footer__col-title">Company</h3>
+        <div class="wc-footer__panel">
+          <ul class="wc-footer__links">
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="#lead-form">Book Appointment</a></li>
+            <li><a href="/doctors">Our Doctors</a></li>
+            <li><a href="https://forms.gle/ur1APuAxpCkAn2i89" target="_blank" rel="noopener noreferrer">Careers</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="wc-footer__col">
+        <button type="button" class="wc-footer__toggle" aria-expanded="false">Policy</button>
+        <h3 class="wc-footer__col-title">Policy</h3>
+        <div class="wc-footer__panel">
+          <ul class="wc-footer__links">
+            <li><a href="/terms">Terms of Service</a></li>
+            <li><a href="/refund">Return &amp; Refund Policy</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="wc-footer__col">
+        <button type="button" class="wc-footer__toggle" aria-expanded="false">Patient Care</button>
+        <h3 class="wc-footer__col-title">Patient Care</h3>
+        <div class="wc-footer__panel">
+          <ul class="wc-footer__links">
+            <li><a href="/homeopathy-departments">Conditions We Treat</a></li>
+            <li><a href="/medical-store">Medical Store</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </nav>
+
+    <div class="wc-footer__connect">
+      <div class="wc-footer__connect-copy">
+        <span class="wc-footer__eyebrow">Connect with us</span>
+        <p class="wc-footer__connect-text">Follow HomoeoKure for health tips, patient stories &amp; clinic updates.</p>
+      </div>
+      <ul class="wc-footer__social" aria-label="Social media">
+        <li>
+          <a href="/contact" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <i class="fa fa-facebook" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="/contact" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="fa fa-instagram" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.youtube.com/channel/UCD_SOXTnuzzLsMKk3kcvnzA" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <i class="fa fa-youtube" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="/contact" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="wc-footer__legal">
+      <p style="margin:0;">&copy; 2026 HomoeoKure™ Homeopathy. All rights reserved.</p>
+      <p style="margin:0;">
+        <a href="/terms">Terms</a> ·
+        <a href="/privacy">Privacy</a> ·
+        <a href="/refund">Refunds</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="fixed_footer" style="padding:2px;">
+    <a href="tel:7905136461" class="call_now_image" id="call_now_button">
+      <img src="/img/call_now.webp" height="50" width="150" loading="lazy" decoding="async" alt="Call HomoeoKure now">
+    </a>
+      </div>
+
+    <div class="fixed_footer_main">
+    <a href="tel:7905136461">
+      <img src="/images/uploads/17269054974237405.png" width="95" height="120" loading="lazy" decoding="async" alt="Call HomoeoKure doctor">
+    </a>
+  </div>
+  </footer>
+
+</body>
+</html>

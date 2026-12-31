@@ -1,0 +1,162 @@
+/* ===================================================================
+   LAZY-LOADED IMAGES - smooth fade-in instead of an abrupt pop-in
+=================================================================== */
+/* ===================================================================
+   HERO HEADING (semantic H1, keeps original visual style)
+=================================================================== */
+.welcome_docmed_info .section-eyebrow{font-size:18px;font-weight:400;color:#1F1F1F;margin-bottom:40px;position:relative;z-index:9;padding-bottom:9px;display:inline-block;}
+.welcome_docmed_info .section-eyebrow:before{content:"";position:absolute;left:0;bottom:0;height:2px;width:50px;background:#FF9800;}
+.welcome_docmed_info h1{font-weight:500;font-size:36px;margin-bottom:10px;}
+@media(max-width:767px){.welcome_docmed_info h1{font-size:30px;}}
+
+.trust-badge-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px;background:#FFF8E1;border-radius:10px;padding:14px 18px;margin:20px 0 25px;}
+.trust-badge-row .rating-pill{display:flex;align-items:center;gap:6px;font-weight:700;color:#1F1F1F;font-size:15px;}
+.trust-badge-row .rating-pill img{height:16px;}
+.trust-badge-row .divider-dot{width:4px;height:4px;border-radius:50%;background:#ccc;}
+.trust-badge-row .recommend-text{font-size:13px;color:#555;}
+.trust-badge-row .recommend-text strong{color:#4caf50;}
+
+/* ===================================================================
+   SECTION HEADINGS (symptom grid / plan / why-choose / videos titles)
+=================================================================== */
+.expert_doctors_area>.container>h2:first-child,
+.welcome_docmed_area>.container>h2:first-child,
+.welcome_docmed_area>h2:first-child{
+  font-size:30px;font-weight:700;color:#1F1F1F;margin-bottom:35px;position:relative;padding-bottom:16px;
+}
+.expert_doctors_area>.container>h2:first-child:after,
+.welcome_docmed_area>.container>h2:first-child:after,
+.welcome_docmed_area>h2:first-child:after{
+  content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:60px;height:3px;background:#FF9800;border-radius:3px;
+}
+@media(max-width:767px){
+  .expert_doctors_area>.container>h2:first-child,
+  .welcome_docmed_area>.container>h2:first-child,
+  .welcome_docmed_area>h2:first-child{font-size:24px;}
+}
+
+/* ===================================================================
+   SEO CONTENT ARTICLE
+=================================================================== */
+.article-content-wrap{max-width:900px;margin:0 auto;}
+.article-byline{display:flex;align-items:center;gap:16px;background:#fff;border-radius:12px;padding:18px 22px;margin-bottom:35px;box-shadow:0 8px 24px rgba(0,0,0,.06);border:1px solid #f2f2f2;}
+.article-byline .byline-photo{width:64px;height:64px;border-radius:50%;object-fit:cover;flex-shrink:0;border:3px solid #FFF3E0;}
+.article-byline .byline-text{display:flex;flex-direction:column;font-size:14px;color:#555;}
+.article-byline .byline-label{font-size:11px;color:#4caf50;font-weight:700;text-transform:uppercase;letter-spacing:.6px;margin-bottom:2px;}
+.article-byline strong{font-size:16px;color:#1F1F1F;}
+.article-byline strong a{color:#1F1F1F;text-decoration:none;}
+.article-byline strong a:hover{color:#FF9800;}
+.article-byline .byline-meta{font-size:13px;color:#888;}
+
+.article-content-wrap h2{font-size:27px;font-weight:700;color:#1F1F1F;margin-top:50px;margin-bottom:20px;padding-bottom:12px;border-bottom:3px solid #FFE0B2;position:relative;}
+.article-content-wrap h2:before{content:"";position:absolute;left:0;bottom:-3px;width:56px;height:3px;background:#FF9800;}
+.article-content-wrap h3{font-size:19px;font-weight:600;color:#1F1F1F;margin-top:26px;margin-bottom:12px;}
+.article-content-wrap p{font-size:16px;line-height:28px;color:#555;text-align:justify;margin-bottom:16px;}
+
+.info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:0 0 22px 0;padding:0;list-style:none;}
+.info-grid li{background:#fff;border:1px solid #f0f0f0;border-radius:10px;padding:14px 16px 14px 42px;position:relative;font-size:15px;line-height:22px;color:#444;box-shadow:0 3px 10px rgba(0,0,0,.03);}
+.info-grid li:before{content:"\2713";position:absolute;left:14px;top:14px;width:20px;height:20px;border-radius:50%;background:#e8f5e9;color:#4caf50;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;}
+.info-grid.causes-grid li:before{content:"!";background:#fff3e0;color:#FF9800;}
+@media(max-width:600px){.info-grid{grid-template-columns:1fr;}}
+
+.article-list{margin:0 0 20px 0;padding:0;list-style:none;}
+.article-list li{position:relative;padding-left:26px;font-size:16px;line-height:28px;color:#555;margin-bottom:8px;}
+.article-list li:before{content:"\2713";position:absolute;left:0;top:0;color:#4caf50;font-weight:700;}
+.article-img{border-radius:12px;margin:22px 0;box-shadow:0 10px 30px rgba(0,0,0,.10);max-width:100%;height:auto;display:block;}
+.note-text{background:#fff8e1;border-left:4px solid #FF9800;padding:14px 18px;font-size:14px;color:#7a5c00;border-radius:6px;margin-bottom:22px;}
+
+.inline-cta-banner{background:linear-gradient(120deg,#FF5722,#FF9800);border-radius:14px;padding:28px 30px;text-align:center;margin:38px 0;box-shadow:0 15px 35px rgba(255,87,34,.25);}
+.inline-cta-banner p{color:#fff;font-size:18px;font-weight:600;margin-bottom:16px;text-align:center;}
+.inline-cta-banner .boxed-btn3{background:#fff;color:#FF5722 !important;box-shadow:0 8px 20px rgba(0,0,0,.15);}
+.inline-cta-banner .boxed-btn3:hover{background:#1F1F1F;color:#fff !important;border-color:#1F1F1F;}
+
+/* remedy cards */
+.remedy-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:20px 0 22px;}
+.remedy-card{background:#fff;border:1px solid #f0f0f0;border-radius:12px;padding:18px 20px;box-shadow:0 4px 14px rgba(0,0,0,.05);}
+.remedy-card .remedy-name{display:inline-block;background:#F5FBFF;color:#2196f3;font-weight:700;font-size:14px;padding:4px 12px;border-radius:20px;margin-bottom:10px;}
+.remedy-card p{font-size:14px;line-height:22px;color:#666;margin:0;text-align:left;}
+
+.benefit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:0 0 22px;padding:0;list-style:none;}
+.benefit-grid li{background:linear-gradient(135deg,#e8f5e9,#f5fff6);border-radius:10px;padding:14px 16px;font-size:14px;line-height:21px;color:#2e5c31;font-weight:500;text-align:center;}
+
+/* FAQ */
+.faq-accordion{margin-bottom:20px;}
+.faq-item{background:#fff;border:1px solid #eee;border-radius:10px;padding:0;margin-bottom:12px;box-shadow:0 3px 12px rgba(0,0,0,.05);overflow:hidden;}
+.faq-item summary{cursor:pointer;list-style:none;padding:18px 48px 18px 20px;font-size:16px;font-weight:600;color:#1F1F1F;position:relative;}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:22px;color:#FF9800;font-weight:700;}
+.faq-item[open] summary:after{content:"\2212";}
+.faq-item[open] summary{border-bottom:1px solid #f5f5f5;background:#FFFBF2;}
+.faq-item summary:hover{background:#FFFBF2;}
+.faq-answer{padding:16px 20px;}
+.faq-answer p{margin:0;font-size:15px;line-height:26px;color:#666;text-align:justify;}
+
+.final-cta-block{background:radial-gradient(120% 70% at 50% 0,rgba(255,152,0,.18),transparent 60%),linear-gradient(160deg,#1c1c1c,#332b24);border-radius:16px;padding:45px 30px;text-align:center;margin-top:45px;}
+.final-cta-block h3{color:#fff;font-size:25px;line-height:1.3;max-width:560px;margin:0 auto 12px;border:none;text-wrap:balance;}
+/* .article-content-wrap p justifies body copy; this short centred blurb must not inherit that. */
+.final-cta-block p{color:#d9d4cf;font-size:15px;line-height:1.65;text-align:center;max-width:520px;margin:0 auto 26px;}
+.final-cta-block .boxed-btn3{font-size:16px;font-weight:700;line-height:1.35;padding:16px 36px;border-radius:10px;box-shadow:0 10px 24px rgba(255,87,34,.28);text-wrap:balance;}
+/* Had no colour of its own, so it inherited the dark body text and vanished on the dark block. */
+.final-cta-block .secondary-link{display:block;margin-top:18px;font-size:14px;line-height:1.6;color:#b9b1a9;}
+.final-cta-block .secondary-link a{color:#ffb04d;text-decoration:underline;text-underline-offset:3px;white-space:nowrap;}
+@media(max-width:575px){
+  .final-cta-block{padding:36px 22px;}
+  .final-cta-block h3{font-size:22px;}
+  .final-cta-block .boxed-btn3{display:block;padding:15px 16px;}
+}
+
+@media(max-width:767px){
+  .article-content-wrap h2{font-size:22px;}
+  .article-byline{flex-direction:column;text-align:center;}
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 190px;
+  margin: 1rem;
+  position: relative;
+  width: 100%;
+  padding: 22px 18px;
+  border: 1px solid #f0f0f0;
+  transition: .25s;
+}
+
+	.card-3 {
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+}
+
+	.card-3:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 34px rgba(0,0,0,0.10);
+}
+
+	.card-3 img[width="80px"] {
+  background: linear-gradient(135deg,#e3f2fd,#f5fbff);
+  border-radius: 50%;
+  padding: 16px;
+  box-sizing: content-box;
+}
+
+	.card-3 p, .card-3 h3 {
+  width: 100%;
+  margin: 0;
+}
+
+	.card-3 h3 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+	.card-3 p {
+  font-size: 15px;
+  line-height: 24px;
+  color: #444;
+  margin-top: 12px;
+}
+
+/* Justified text on a ~340px column opens wide gaps between words; keep it for desktop only. */
+@media(max-width:767px){.article-content-wrap p,.faq-answer p,.article-content-wrap li{text-align:left;}}

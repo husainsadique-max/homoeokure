@@ -1,0 +1,2067 @@
+<!doctype html>
+<html class="no-js" lang="en">
+
+<head>
+    <!-- Replaces Modernizr (8.4 KB), whose only remaining job here was dropping
+         .no-js. owl.carousel.min.css keys `.no-js .owl-carousel{display:block}`
+         off it so carousels stay visible without JS. Must stay inline and
+         non-deferred so the class is gone before first paint. -->
+    <script>document.documentElement.className=document.documentElement.className.replace(/\bno-js\b/,'js')</script>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+<title>Homeopathy Blog — Articles &amp; Remedy Guides | HomoeoKure™</title>
+    <meta name="description" content="Explore HomoeoKure™'s homeopathy blog — condition guides, remedy profiles and treatment tips from our doctors in Kanpur.">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="/blog" />
+    <meta property="og:title" content="Homeopathy Blog — Articles &amp; Remedy Guides | HomoeoKure™" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="/blog" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:site_name" content="HomoeoKure Homeopathy" />
+
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <link rel="preconnect" href="https://connect.facebook.net">
+    <link rel="icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+
+    <!-- Critical CSS: one concatenated file (Bootstrap + FA + site + header +
+         footer) plus self-hosted Lato. Six render-blocking stylesheets used to
+         serialize on mobile 4G; this is one round-trip. Font Awesome stays in
+         the blocking bundle because header icons paint above the fold. -->
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/lato-latin-400.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/fontawesome-webfont.woff2?v=4.7.0" crossorigin>
+    <link rel="stylesheet" href="/css/app.min.css">
+
+    <!-- Non-critical CSS (async preload). slicknav only styles the mobile menu
+         that jquery.slicknav builds on DOM ready, so it cannot affect first paint. -->
+    <link rel="preload" as="style" href="/css/slicknav.css" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="/css/owl.carousel.min.css" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+    <link rel="stylesheet" href="/css/slicknav.css">
+    <link rel="stylesheet" href="/css/owl.carousel.min.css">
+    </noscript>
+
+    <!-- JS: everything deferred, including jQuery.
+         Page scripts run at parse time and call $(document).ready(...) before
+         jQuery exists, so this shim queues those callbacks; jq-ready-flush.js
+         hands them to the real jQuery immediately after it loads. Keep the
+         shim before, and the flush directly after, the jQuery tag. -->
+    <script>
+    (function (w) {
+        var q = w.__jqReadyQueue = [];
+        function shim() {
+            return { ready: function (fn) { if (typeof fn === 'function') { q.push(fn); } return this; } };
+        }
+        w.$ = w.jQuery = shim;
+    })(window);
+    </script>
+    <script defer src="/js/app.min.js"></script>
+
+<script>
+  function trackMyCustomEvent() {
+    if (typeof gtag === 'function') {
+      gtag('event', 'FORMFILLED', {
+        event_category: 'custom_category',
+        event_label: 'custom_label',
+        value: 42
+      });
+    }
+  }
+</script>
+
+<!-- Facebook Pixel Code — Meta base snippet: https://developers.facebook.com/documentation/meta-pixel/get-started -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '224103149186904');
+  fbq('init', '839691716824476');
+  fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt=""
+  src="https://www.facebook.com/tr?id=224103149186904&ev=PageView&noscript=1"
+/></noscript>
+<noscript><img height="1" width="1" style="display:none" alt=""
+  src="https://www.facebook.com/tr?id=839691716824476&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Facebook Pixel Code -->
+
+
+<!-- Universal Analytics (UA-36522454-2) removed: UA stopped processing hits
+     in July 2023, so gtag.js was ~100 KB of dead JavaScript on every page.
+     Analytics run through GTM below. gtag() is kept as a thin dataLayer
+     shim so trackMyCustomEvent() and any page-level gtag('event', ...) calls
+     still reach GTM. -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MHD67TK');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Microsoft Clarity (o9nzt5hnqk) removed 2026-09-06 to cut third-party JS. -->
+
+</head>
+
+<body class="wc-body">
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MHD67TK"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+    <!-- header-start -->
+    <header class="wc-header">
+      <div class="header-area">
+        <div id="sticky-header" class="main-header-area">
+          <div class="container">
+            <div class="row align-items-center wc-header__row">
+              <div class="col-auto wc-header__brand-col">
+                <a class="wc-header__logo" href="/index.html">
+                  <img src="/img/logo.png" alt="HomoeoKure Homeopathy Logo" width="200" height="30">
+                </a>
+              </div>
+              <div class="col-lg d-none d-lg-block">
+                <div class="main-menu">
+                  <nav aria-label="Primary">
+                    <ul id="navigation">
+                      <li><a href="/index.html">Home</a></li>
+                      <li><a href="/homeopathy-departments">Diseases</a></li>
+                      <li><a href="/reviews">Reviews</a></li>
+                                            <li><a class="active" aria-current="page" href="/blog">Blog</a></li>
+                                            <li><a href="#">About <span class="wc-header__caret" aria-hidden="true"></span></a>
+                        <ul class="submenu">
+                          <li><a href="/management">Management</a></li>
+                                                    <li><a href="/doctors">Doctors</a></li>
+                                                    <li><a href="/about">About Us</a></li>
+                        </ul>
+                      </li>
+                      <li><a href="/contact">Contact</a></li>
+                    </ul>
+                  </nav>
+                </div>
+              </div>
+              <div class="col-auto wc-header__actions-col d-lg-none">
+                <div class="Appointment wc-header__actions">
+                  <div class="mobile_menu d-block d-lg-none"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- header-end -->
+<style>
+.blog-wrap{padding:40px 0 60px;background:#f9f7f7;}
+.blog-hero{text-align:center;max-width:680px;margin:0 auto 40px;}
+.blog-hero h1{font-size:34px;font-weight:800;color:#1F1F1F;margin-bottom:12px;}
+.blog-hero p{font-size:15px;color:#666;line-height:24px;}
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px;}
+.blog-card{display:flex;flex-direction:column;background:#fff;border:1px solid #eee;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.04);transition:transform .25s,box-shadow .25s;}
+.blog-card:hover{transform:translateY(-6px);box-shadow:0 18px 34px rgba(0,0,0,.10);text-decoration:none;}
+.blog-card-img{width:100%;height:170px;background:#f0f0f0;overflow:hidden;}
+.blog-card-img img{width:100%;height:100%;object-fit:cover;display:block;}
+.blog-card-body{padding:18px 20px 22px;flex:1;display:flex;flex-direction:column;}
+.blog-card-body h2{font-size:16.5px;font-weight:700;color:#1F1F1F;margin:0 0 8px;line-height:1.4;}
+.blog-card-body p{font-size:13.5px;color:#777;line-height:20px;margin:0;flex:1;}
+.blog-card-meta{margin-top:14px;font-size:11.5px;color:#aaa;text-transform:uppercase;letter-spacing:.4px;}
+
+/* --- article --- */
+.blog-article-wrap{max-width:960px;margin:0 auto;background:#fff;border-radius:18px;padding:44px 56px;box-shadow:0 4px 20px rgba(0,0,0,.04);}
+@media(max-width:600px){.blog-article-wrap{padding:26px 20px;}}
+.blog-breadcrumb{font-size:13px;color:#888;margin-bottom:18px;}
+.blog-breadcrumb a{color:#888;text-decoration:none;}
+.blog-breadcrumb a:hover{color:#FF5722;}
+.blog-article-wrap h1{font-size:32px;font-weight:800;color:#1F1F1F;line-height:1.25;margin-bottom:18px;}
+.blog-article-wrap h2{font-size:23px;font-weight:700;color:#1F1F1F;margin:34px 0 14px;}
+.blog-article-wrap h3{font-size:19px;font-weight:700;color:#1F1F1F;margin:26px 0 12px;}
+.blog-article-wrap p{font-size:15.5px;line-height:27px;color:#444;margin:0 0 16px;}
+.blog-article-wrap ul,.blog-article-wrap ol{margin:0 0 18px;padding-left:22px;}
+.blog-article-wrap li{font-size:15.5px;line-height:26px;color:#444;margin-bottom:6px;}
+.blog-article-wrap a{color:#FF5722;text-decoration:underline;}
+.blog-article-wrap img{max-width:100%;height:auto;border-radius:10px;margin:8px 0 20px;}
+.blog-article-wrap blockquote{border-left:4px solid #FF9800;background:#FFF8E1;padding:14px 20px;border-radius:0 10px 10px 0;margin:0 0 20px;}
+.blog-article-wrap blockquote p{margin:0;color:#5a4a2a;}
+.blog-summary{background:#FFF3E0;border-radius:10px;padding:16px 20px;font-size:14.5px;color:#5a4a2a;}
+.blog-table-wrap{overflow-x:auto;margin:0 0 22px;-webkit-overflow-scrolling:touch;}
+.blog-table-wrap table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:460px;}
+.blog-table-wrap th,.blog-table-wrap td{padding:10px 14px;border:1px solid #eee;text-align:left;vertical-align:top;line-height:23px;color:#444;}
+.blog-table-wrap th{background:#FFF3E0;font-weight:700;color:#1F1F1F;}
+.blog-table-wrap tbody tr:nth-child(even){background:#fbfbfb;}
+.blog-article-meta{display:flex;flex-wrap:wrap;align-items:center;gap:14px;font-size:12.5px;color:#999;margin-bottom:26px;}
+.blog-byline{display:inline-flex;align-items:center;gap:10px;color:#555;font-size:13.5px;}
+.blog-byline img{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;}
+.blog-byline a{color:#FF5722;font-weight:700;text-decoration:none;}
+.blog-byline a:hover{text-decoration:underline;}
+.blog-byline .blog-byline-cred{display:block;font-size:11.5px;font-weight:400;color:#888;}
+.blog-card-img img{width:100%;height:100%;object-fit:cover;display:block;}
+.blog-article-cta{margin-top:36px;background:linear-gradient(120deg,#FF5722,#FF9800);border-radius:16px;padding:26px 28px;text-align:center;}
+.blog-article-cta p{color:#fff;font-size:16px;font-weight:600;margin-bottom:14px;}
+.blog-article-cta a{display:inline-block;background:#fff;color:#FF5722 !important;font-weight:700;padding:12px 26px;border-radius:30px;text-decoration:none;}
+.blog-back-link{display:inline-block;margin-top:30px;font-size:14px;color:#888;text-decoration:none;}
+.blog-back-link:hover{color:#FF5722;}
+
+/* --- FAQ accordion --- */
+.blog-faq-section{margin-top:38px;}
+.blog-faq-section > h2{font-size:23px;font-weight:700;color:#1F1F1F;margin:0 0 16px;}
+.blog-faq-list{border-top:1px solid #eee;}
+.blog-faq-item{border-bottom:1px solid #eee;}
+.blog-faq-item summary{list-style:none;cursor:pointer;padding:18px 30px 18px 0;font-size:16px;font-weight:600;color:#1F1F1F;position:relative;}
+.blog-faq-item summary::-webkit-details-marker{display:none;}
+.blog-faq-item summary::after{content:"+";position:absolute;right:2px;top:16px;font-size:22px;font-weight:400;color:#FF5722;transition:transform .2s;}
+.blog-faq-item[open] summary::after{transform:rotate(45deg);}
+.blog-faq-answer{padding:0 0 18px;font-size:14.5px;line-height:24px;color:#555;}
+</style>
+
+<div class="blog-wrap">
+  <div class="container">
+    <div class="blog-hero">
+      <h1>Homeopathy Blog — Articles &amp; Remedy Guides | HomoeoKure™</h1>
+      <p>Condition guides, remedy profiles and treatment tips from our doctors in Kanpur.</p>
+    </div>
+    <div class="blog-grid">
+      <a class="blog-card" href="/blog/how-to-treat-thyroid-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Homeopathic Medicine for Thyroid: Keep Thyronorm" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for Thyroid: Keep Thyronorm</h2>
+          <p>Homeopathic medicine for thyroid does not replace the tablet. When the gland is underactive, levothyroxine (Thyronorm, Eltroxin, and the same drug…</p>
+          <div class="blog-card-meta">Nov 4, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/best-homeopathic-clinic">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Best Homeopathic Clinic in India: 5-Minute Check" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Best Homeopathic Clinic in India: 5-Minute Check</h2>
+          <p>There is no official best homeopathic clinic in India. No ministry ranks clinics, online or near you. The check that works is free and takes about…</p>
+          <div class="blog-card-meta">Nov 4, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-hernia-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-hernia-with-homeopathy/images/hernia-truss-not-a-cure.webp" alt="Homeopathy for Hernia: Surgery When It Hurts, Not Calc" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Hernia: Surgery When It Hurts, Not Calc</h2>
+          <p>Homeopathic medicine for hernia is sold as Calcarea fluorica, Lycopodium or Nux. A hernia is a defect in the abdominal wall (or diaphragm) through…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-heel-pain-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-heel-pain-with-homeopathy/images/heel-pain-calf-stretch-wall.webp" alt="Homeopathy for Heel Pain: Stretch the Plantar Fascia" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Heel Pain: Stretch the Plantar Fascia</h2>
+          <p>Homeopathic medicine for heel pain is chosen on when it bites — Rhus tox when it is stiff then eases on walking, Ruta when it is bruised at insertion…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/hecla-lava-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/hecla-lava-uses/images/hecla-lava-ash-tablets.webp" alt="Hecla Lava 3X: Toothache, Jaw Swelling, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Hecla Lava 3X: Toothache, Jaw Swelling, Side Effects</h2>
+          <p>Hecla lava (Hekla lava) is volcanic scoria from Mount Hekla in Iceland, triturated into a homeopathic and biochemic tablet. Boericke gives it for…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/ferrum-phosphoricum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/ferrum-phosphoricum-uses/images/ferrum-phosphoricum-tablets.webp" alt="Ferrum Phosphoricum 6X Uses: Fever, Dose, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Ferrum Phosphoricum 6X Uses: Fever, Dose, Side Effects</h2>
+          <p>Ferrum phosphoricum 6X is Schüssler&#039;s tissue salt of iron phosphate, classically given in the first hours of a mild fever or cold — flushed face,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-gerd-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-gerd-with-homeopathy/images/gerd-sleeping-head-elevated.webp" alt="Homeopathic Medicine for GERD: Limits and Red Flags" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for GERD: Limits and Red Flags</h2>
+          <p>Homeopathic medicine for GERD is chosen on the pattern of the reflux — night sour vomiting (Robinia(/blog/robinia-pseudacacia-uses)),…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/eucalyptus-globulus-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/eucalyptus-globulus-uses/images/eucalyptus-leaves-steam-globules.webp" alt="Eucalyptus Globulus 30: Steam Versus Toxic Oil Safety" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Eucalyptus Globulus 30: Steam Versus Toxic Oil Safety</h2>
+          <p>Eucalyptus globulus appears in Indian chemists as globules (30C), mother tincture (Q), and as essential oil in rubs and droppers. Homeopaths…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-cataract-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-cataract-with-homeopathy/images/cataract-eye-exam-chart.webp" alt="Homeopathy for Cataract: Surgery, Not Cineraria Drops" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Cataract: Surgery, Not Cineraria Drops</h2>
+          <p>Homeopathic medicine for cataract is a 19th-century picture (Cineraria drops, Calcarea fluorica, Phosphorus) — not a way to clear a cloudy lens. is…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/calcarea-fluorica-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/calcarea-fluorica-uses/images/calcarea-fluorica-tablets.webp" alt="Calcarea Fluorica 6X &amp; 12X: Uses, Dosage, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Calcarea Fluorica 6X &amp; 12X: Uses, Dosage, Side Effects</h2>
+          <p>Calcarea Fluorica is the homeopathic and biochemic preparation of calcium fluoride (fluorspar), and is Schüssler&#039;s tissue salt No. 1 — the elasticity…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/bryonia-alba-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/bryonia-alba-uses/images/bryonia-still-bed-water-globules.webp" alt="Bryonia Alba 30: Uses, Dose, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Bryonia Alba 30: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Homeopathic Bryonia alba is made from the fresh root of Bryonia alba (white bryony) and is sold in India mostly as 30C, 200C or 1M…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/ignatia-amara-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/ignatia-amara-uses/images/ignatia-amara-globules.webp" alt="Ignatia 30 Uses: Grief, Lump in Throat, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Ignatia 30 Uses: Grief, Lump in Throat, Side Effects</h2>
+          <p>Ignatia 30 is the usual home potency of St. Ignatius bean (Strychnos ignatii). Homeopaths classically give it for recent grief with involuntary…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/trillium-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Trillium 30 and Q Uses: Dose, Side Effects, Bleeding" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Trillium 30 and Q Uses: Dose, Side Effects, Bleeding</h2>
+          <p>Short answer: Trillium pendulum (beth root, birthroot) is a classical homeopathic remedy for bright-red, profuse bleeding — from the womb, nose,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-fungal-infection-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-fungal-infection-with-homeopathy/images/How-To-Treat-Fungal-Infection-With-Homeopathy.png" alt="How To Treat Fungal Infection With Homeopathy?"></div>
+        <div class="blog-card-body">
+          <h2>How To Treat Fungal Infection With Homeopathy?</h2>
+          <p>Summary: Treating fungal infections with homeopathy can be a safe and effective alternative to traditional medications. Homeopathic treatment for…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-fatty-liver-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-fatty-liver-with-homeopathy/images/fatty-liver-mediterranean-plate.webp" alt="Homeopathic Medicine for Fatty Liver: What It Cannot Do" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for Fatty Liver: What It Cannot Do</h2>
+          <p>Homeopathic medicine for fatty liver has not been shown to reverse steatosis or fibrosis the way weight loss can. The disease is now often called…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/blatta-orientalis-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/blatta-orientalis-uses/images/blatta-orientalis-globules.webp" alt="Blatta Orientalis 30: Asthma Picture, Dose, Safety" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Blatta Orientalis 30: Asthma Picture, Dose, Safety</h2>
+          <p>Blatta orientalis 30 is prepared from the Oriental cockroach (Blatta orientalis, black beetle). Homeopaths classically give it for asthma with a lot…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-insomnia-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-insomnia-with-homeopathy/images/How-To-Treat-Insomnia-With-Homeopathy.png" alt="How To Treat Insomnia With Homeopathy?"></div>
+        <div class="blog-card-body">
+          <h2>How To Treat Insomnia With Homeopathy?</h2>
+          <p>Summary: Homeopathy is known to treat insomnia with tailored treatments that target the root causes of sleep disturbances. Homeopathic treatment for…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-sinusitis-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-sinusitis-with-homeopathy/images/sinusitis-saline-rinse-setup.webp" alt="Homeopathic Medicine for Sinusitis: Kali Mur, Flags" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for Sinusitis: Kali Mur, Flags</h2>
+          <p>Homeopathic medicine for sinusitis is chosen on the colour and the pain — Kali mur for white-blocked, Hydrastis for yellow-ropy, Hepar when it is…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/urtica-urens-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/urtica-urens-uses/images/urtica-urens-nettle-globules.webp" alt="Urtica Urens 30 Uses: Hives, Burns, Not Nettle Tea" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Urtica Urens 30 Uses: Hives, Burns, Not Nettle Tea</h2>
+          <p>Urtica urens 30 is the usual home potency of dwarf stinging nettle. Homeopaths classically give it for prickling, stinging hives, first-degree burns,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/nux-vomica-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/nux-vomica-uses/images/nux-vomica-seeds-and-globules.webp" alt="Nux Vomica 30 Uses: Hangover, Dose, Strychnine Risk" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Nux Vomica 30 Uses: Hangover, Dose, Strychnine Risk</h2>
+          <p>Nux vomica 30 is the usual home potency of Strychnos nux-vomica (poison nut). Homeopaths classically give it for hangover, ineffectual constipation,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/avena-sativa-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/avena-sativa-uses/images/avena-sativa-oats-tincture.webp" alt="Avena Sativa Q Uses: Oat Tincture for Sleep Limits" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Avena Sativa Q Uses: Oat Tincture for Sleep Limits</h2>
+          <p>Avena sativa Q is a mother tincture of common oat (Avena sativa). Boericke used it in material drop doses for nervous exhaustion, sleeplessness…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/gymnema-sylvestre-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/gymnema-sylvestre-uses/images/gymnema-gurmar-glucometer-dropper.webp" alt="Gymnema Sylvestre Q: Uses, Dose, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Gymnema Sylvestre Q: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Gymnema sylvestre (gurmar, &quot;sugar destroyer&quot;) is a climbing vine of India whose leaves contain gymnemic acids that temporarily dull the…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-fistula-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-fistula-with-homeopathy/images/fistula-surgical-consult-folder.webp" alt="Homeopathy for Anal Fistula: Surgery, Not Silicea 30" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Anal Fistula: Surgery, Not Silicea 30</h2>
+          <p>Homeopathic medicine for fistula is chosen on the discharge picture — Silicea when there is a thin, persistent sinus that “won’t finish,” Nitric acid…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-hair-fall-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-hair-fall-with-homeopathy/images/How-To-Treat-Hair-Fall-With-Homeopathy.png" alt="Homeopathic Medicines for Hair Fall &amp; Hair Loss"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicines for Hair Fall &amp; Hair Loss</h2>
+          <p>Summary: The role of homeopathic treatment for hair fall in managing is evident that homeopathy offers a holistic approach to addressing hair loss.…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-nausea-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-nausea-with-homeopathy/images/nausea-ginger-tea-crackers.webp" alt="Homeopathic Medicine for Nausea: Cause, Then Picture" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for Nausea: Cause, Then Picture</h2>
+          <p>Homeopathic medicine for nausea is chosen on when it comes — Cocculus for motion and night-watching, Ipecac when it sits constant and vomit does not…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-itching-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-itching-with-homeopathy/images/itching-fragrance-free-moisturizer.webp" alt="Homeopathy for Itching: Find the Cause, Then Picture" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Itching: Find the Cause, Then Picture</h2>
+          <p>Homeopathic medicine for itching is chosen on how it itches — Sulphur when it burns and hates heat and bathing, Urtica when it stings like nettles —…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/vinca-minor-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Vinca Minor 30 and Q: Uses, Dose, Side Effects" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Vinca Minor 30 and Q: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Vinca minor (lesser periwinkle) is a homeopathic remedy classically listed for the scalp and hair — matted hair, itchy oozing or…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-vomiting-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="How To Treat Vomiting With Homeopathy?" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>How To Treat Vomiting With Homeopathy?</h2>
+          <p>What is Vomiting? Vomiting, also called emesis, is the forceful ejection of the content of the stomach through the mouth. It is unconsciously and…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/aspidosperma-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/aspidosperma-uses/images/aspidosperma-quebracho-globules.webp" alt="Aspidosperma Uses: Quebracho Breath, Dose, Safety Tips" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Aspidosperma Uses: Quebracho Breath, Dose, Safety Tips</h2>
+          <p>Aspidosperma is homeopathic Aspidosperma quebracho-blanco (white quebracho). Boericke called it the “digitalis of the lungs”: want of breath on…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/calcarea-sulphurica-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/calcarea-sulphurica-uses/images/calcarea-sulphurica-tablets.webp" alt="Calcarea Sulphurica 6X Uses: Yellow Pus, Tissue Salt" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Calcarea Sulphurica 6X Uses: Yellow Pus, Tissue Salt</h2>
+          <p>Calcarea sulphurica 6X is a biochemic tissue salt of calcium sulphate (gypsum). Homeopaths and Schuessler pharmacists give it when thick yellow pus…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-liver-cirrhosis-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-liver-cirrhosis-with-homeopathy/images/cirrhosis-alcohol-free-clinic.webp" alt="Homeopathy for Cirrhosis: Hepatology, Not Chelidonium" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Cirrhosis: Hepatology, Not Chelidonium</h2>
+          <p>Homeopathic medicine for liver cirrhosis is sold as Chelidonium, Carduus, Lycopodium or “liver tinctures.” Cirrhosis is fibrosis and nodule formation…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/ginseng-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Ginseng Q and 30: Uses, Dose, Side Effects" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Ginseng Q and 30: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Homeopathic Ginseng is made from the root of Panax ginseng (Asian or Korean ginseng) and is sold in India as a mother tincture (Q) and…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-mouth-ulcers-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-mouth-ulcers-with-homeopathy/images/mouth-ulcers-salt-rinse-glass.webp" alt="Homeopathic Medicine for Mouth Ulcers: Borax Limits" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for Mouth Ulcers: Borax Limits</h2>
+          <p>Homeopathic medicine for mouth ulcers is chosen on the sore’s character — Borax when the mouth is tender with pearly spots, Nitric acid when cracks…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-breathlessness-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-breathlessness-with-homeopathy/images/breathlessness-pulse-oximeter.webp" alt="Homeopathy for Breathlessness: Red Flags Before Arsenic" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Breathlessness: Red Flags Before Arsenic</h2>
+          <p>Homeopathic medicine for breathlessness is chosen on pattern — restlessness at 1 a.m., rattling mucus, want of air on stairs — not as a proven oxygen…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/phytolacca-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/phytolacca-uses/images/phytolacca-pokeweed-globules.webp" alt="Phytolacca 30 Uses: Sore Throat, Mastitis, Pokeweed" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Phytolacca 30 Uses: Sore Throat, Mastitis, Pokeweed</h2>
+          <p>Phytolacca 30 is the usual home potency of pokeweed (Phytolacca americana / P. decandra). Homeopaths classically give it for a dark, painful throat…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/baptisia-tinctoria-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/baptisia-tinctoria-uses/images/baptisia-fever-wild-indigo-globules.webp" alt="Baptisia Tinctoria 30 and Q: Uses, Dose, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Baptisia Tinctoria 30 and Q: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Baptisia tinctoria (wild indigo) is a homeopathic remedy made from the fresh root of a North American pea-family plant. Classical…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/arsenicum-album-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/arsenicum-album-uses/images/arsenicum-midnight-water-globules.webp" alt="Arsenicum Album 30 Uses: Restless Burning, Not Arsenic" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Arsenicum Album 30 Uses: Restless Burning, Not Arsenic</h2>
+          <p>Arsenicum album 30 is the usual home potency of arsenic trioxide. Homeopaths classically give it for a restless, anxious, chilly patient with burning…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-homeopathy-can-help-in-treating-cough">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-homeopathy-can-help-in-treating-cough/images/How-homeopathy-can-help-in-treating-cough.png" alt="Homeopathic Medicine for Cough: Dry, Wet, Whooping"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for Cough: Dry, Wet, Whooping</h2>
+          <p>Summary: Homeopathy offers a tailored approach to treating coughs by considering their distinct characteristics and underlying causes. With remedies…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/ocimum-canum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Ocimum Canum Q and 30: Uses, Dose, Side Effects" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Ocimum Canum Q and 30: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Homeopathic Ocimum canum is made from the fresh herb of hoary basil and is sold in India as mother tincture (Q) and as 30C or 200C…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-diabetes-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-diabetes-with-homeopathy/images/How-To-Treat-Diabetes-With-Homeopathy.webp" alt="Homeopathic Medicine for Diabetes: What It Cannot Do" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for Diabetes: What It Cannot Do</h2>
+          <p>Homeopathic medicine for diabetes does not treat, cure or replace insulin or metformin. Type 1 diabetes needs insulin every day to survive. Type 2…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-knee-pain-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-knee-pain-with-homeopathy/images/knee-pain-walking-exercise.webp" alt="Homeopathic Medicine for Knee Pain: Rhus, Bryonia" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for Knee Pain: Rhus, Bryonia</h2>
+          <p>Homeopathic medicine for knee pain is chosen on what the joint wants — Rhus tox when it is stiff then eases on motion, Bryonia when every step is…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/hypericum-perforatum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/hypericum-perforatum-uses/images/hypericum-crushed-finger-globules.webp" alt="Hypericum 30 Uses: Nerve Injury, Not St John&#039;s Wort" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Hypericum 30 Uses: Nerve Injury, Not St John&#039;s Wort</h2>
+          <p>Hypericum perforatum 30 is the usual home potency of St John&#039;s wort. Homeopaths classically give it for injuries to nerve-rich parts — crushed…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/causticum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/causticum-uses/images/causticum-scarf-water-globules.webp" alt="Causticum 30 Uses: Weak Bladder, Burns, Hoarseness" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Causticum 30 Uses: Weak Bladder, Burns, Hoarseness</h2>
+          <p>Homeopaths classically give it for raw, burning mucous membranes, hoarseness, urine that leaks on a cough, slow paresis pictures, and old burns that…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-toothache-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-toothache-with-homeopathy/images/toothache-dental-appointment-card.webp" alt="Homeopathic Medicine for Toothache: Book a Dentist" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for Toothache: Book a Dentist</h2>
+          <p>Homeopathic medicine for toothache is chosen on how the tooth hurts — Chamomilla when it is unbearable and worse warmth, Belladonna when it is…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/acidum-sulphuricum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Acid Sulph 30, 200: Acidum Sulphuricum Uses, Side Effects" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Acid Sulph 30, 200: Acidum Sulphuricum Uses, Side Effects</h2>
+          <p>Short answer: Acid Sulph is short for Acidum sulphuricum (also written Sulphuricum acidum), a homeopathic remedy made from very dilute sulphuric acid…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/argentum-nitricum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/argentum-nitricum-uses/images/argentum-nitricum-globules.webp" alt="Argentum Nitricum 30 Uses: Anxiety, Sweets, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Argentum Nitricum 30 Uses: Anxiety, Sweets, Side Effects</h2>
+          <p>Argentum nitricum 30 is the usual home potency of silver nitrate. Homeopaths classically give it for anticipatory anxiety with diarrhea, a hurried…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/amloki-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Amloki (Amla) Uses: Vitamin C, Sugar, Dose" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Amloki (Amla) Uses: Vitamin C, Sugar, Dose</h2>
+          <p>Short answer: Amloki is amla, Indian gooseberry (Phyllanthus emblica, older name Emblica officinalis). Fresh fruit is a food. A review of lab reports…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/hyoscyamus-niger-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/hyoscyamus-niger-uses/images/hyoscyamus-henbane-globules.webp" alt="Hyoscyamus Niger 30: Cough, Mind, Risks" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Hyoscyamus Niger 30: Cough, Mind, Risks</h2>
+          <p>Short answer: Hyoscyamus niger is henbane, a nightshade full of hyoscyamine, scopolamine, and atropine. Homeopathic 30C is not a cup of henbane tea.…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/tribulus-terrestris-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Tribulus Terrestris Q Uses: Dose, Side Effects, Facts" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Tribulus Terrestris Q Uses: Dose, Side Effects, Facts</h2>
+          <p>Short answer: Tribulus terrestris (puncture vine, gokhru) is a spiny desert-ground plant. In Indian homeopathic and Ayurvedic practice it is used for…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/syzygium-jambolanum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/syzygium-jambolanum-uses/images/syzygium-jamun-glucometer-dropper.webp" alt="Syzygium Jambolanum Q: Diabetes Evidence, Dose" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Syzygium Jambolanum Q: Diabetes Evidence, Dose</h2>
+          <p>Short answer: Syzygium jambolanum (Syzygium cumini, jamun / Java plum) mother tincture is India’s most-searched “homeopathic diabetes” bottle. Animal…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/abroma-augusta-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Abroma Augusta Q: Uses, Dose, Side Effects" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Abroma Augusta Q: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Abroma augusta (ulat kambal, devil&#039;s cotton) is sold in Indian homeopathy shops mainly as mother tincture (Q), with 30C and 200C…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/hydrangea-arborescens-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/hydrangea-arborescens-uses/images/hydrangea-arborescens-white-blooms.webp" alt="Hydrangea Arborescens Q: Gravel Picture, Not Stones" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Hydrangea Arborescens Q: Gravel Picture, Not Stones</h2>
+          <p>Hydrangea arborescens Q is a mother tincture of smooth hydrangea / sevenbark. Homeopaths classically give it for white sandy urine, gravel and lumbar…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-premature-ejaculation-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-premature-ejaculation-with-homeopathy/images/premature-ejaculation-consultation-desk.webp" alt="Homeopathy for Premature Ejaculation: Clinical Limits" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Premature Ejaculation: Clinical Limits</h2>
+          <p>ISSM defines lifelong PE as ejaculation always or nearly always within about one minute of vaginal penetration, with lack of control and distress;…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-gout-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-gout-with-homeopathy/images/gout-ice-pack-footstool.webp" alt="Homeopathy for Gout: Colchicine, Not Colchicum 30C" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Gout: Colchicine, Not Colchicum 30C</h2>
+          <p>Homeopathic medicine for gout is chosen on the attack picture — Colchicum when the great toe is red, swollen and cannot be touched, Ledum when it is…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/nitric-acid-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/nitric-acid-uses/images/nitric-acid-globules.webp" alt="Nitricum Acidum 30: Fissures, Warts, Splinter Pain" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Nitricum Acidum 30: Fissures, Warts, Splinter Pain</h2>
+          <p>Nitricum acidum 30 (nitric acid, Aqua fortis in the old books) is the homeopathic dilution of HNO₃. Homeopaths classically give it when skin and…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/acidum-phosphoricum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/acidum-phosphoricum-uses/images/acidum-phosphoricum-globules.webp" alt="Acidum Phosphoricum 30: Fatigue Picture, Dose, Risks" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Acidum Phosphoricum 30: Fatigue Picture, Dose, Risks</h2>
+          <p>Acidum phosphoricum (phosphoric acid) is classically given when the mind tires before the body — apathy after grief, exams, a long fever, or fluid…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-piles-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-piles-with-homeopathy/images/How-To-Treat-Piles-With-Homeopathy.png" alt="How To Treat Piles With Homeopathy?"></div>
+        <div class="blog-card-body">
+          <h2>How To Treat Piles With Homeopathy?</h2>
+          <p>Summary: Homeopathy has certainly emerged as a powerful and enduring remedy for managing piles. Homeopathic treatment for piles is an all-inclusive…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/kali-muriaticum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/kali-muriaticum-uses/images/kali-muriaticum-globules.webp" alt="Kali Muriaticum 6X Uses: White Mucus, Dose, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Kali Muriaticum 6X Uses: White Mucus, Dose, Side Effects</h2>
+          <p>Kali muriaticum 6X is Schüssler&#039;s tissue salt of potassium chloride, classically given in the second stage of a cold — thick white or grey mucus, a…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-blood-pressure-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-blood-pressure-with-homeopathy/images/blood-pressure-cuff-logbook.webp" alt="Homeopathic Medicine for High BP: Limits and Red Flags" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for High BP: Limits and Red Flags</h2>
+          <p>Homeopathic medicine for blood pressure cannot lower millimetres of mercury the way amlodipine, telmisartan or a thiazide can. Hypertension is…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-irregular-periods-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-irregular-periods-with-homeopathy/images/irregular-periods-calendar-test.webp" alt="Homeopathy for Irregular Periods: Test, Then Picture" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Irregular Periods: Test, Then Picture</h2>
+          <p>Homeopathic medicine for irregular periods is chosen on the cycle picture — Pulsatilla when periods are changeable and late, Sepia when they are…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-gallbladder-stones-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-gallbladder-stones-with-homeopathy/images/gallbladder-simple-meal.webp" alt="Homeopathy for Gallbladder Stones: What It Cannot Do" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Gallbladder Stones: What It Cannot Do</h2>
+          <p>Homeopathic medicine for gallbladder stones does not dissolve calculi or replace laparoscopic cholecystectomy when stones cause symptoms. is plain:…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/agaricus-muscarius-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/agaricus-muscarius-uses/images/agaricus-fly-agaric-gloves-globules.webp" alt="Agaricus Muscarius 30: Uses, Dose, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Agaricus Muscarius 30: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Homeopathic Agaricus muscarius is made from the fly agaric mushroom (Amanita muscaria, the red cap with white spots) and is sold in…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/apis-mellifica-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/apis-mellifica-uses/images/apis-mellifica-ice-pack-globules.webp" alt="Apis Mellifica 30: Hot Stinging Swelling, Not Adrenaline" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Apis Mellifica 30: Hot Stinging Swelling, Not Adrenaline</h2>
+          <p>Apis mellifica 30 is the usual home potency of the honeybee. Homeopaths classically give it for hot, rosy, puffy swellings that sting and burn, worse…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/aconitum-napellus-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/aconitum-napellus-uses/images/aconite-monkshood-thermometer-globules.webp" alt="Aconitum Napellus 30: Uses, Dose, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Aconitum Napellus 30: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Homeopathic Aconitum napellus (Aconite) is made from monkshood or wolfsbane, Aconitum napellus, and is sold in India mostly as 30C or…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/kali-bromatum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/kali-bromatum-uses/images/kali-bromatum-globules.webp" alt="Kali Bromatum 30 Uses: Acne, Restlessness, Bromism" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Kali Bromatum 30 Uses: Acne, Restlessness, Bromism</h2>
+          <p>Kali bromatum 30 is the usual home potency of potassium bromide (KBr). Homeopaths classically give it for acne with fidgety hands and agitated…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-skin-rashes-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-skin-rashes-with-homeopathy/images/How-To-Treat-Skin-Rashes-With-Homeopathy.png" alt="How To Treat Skin Rashes With Homeopathy?"></div>
+        <div class="blog-card-body">
+          <h2>How To Treat Skin Rashes With Homeopathy?</h2>
+          <p>What is Skin Rashes? A skin rash is a condition in which the skin becomes red, inflamed, and bumpy. These rashes can vary in nature, with some being…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-xanthelasma-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-xanthelasma-with-homeopathy/images/xanthelasma-lipid-report.webp" alt="Homeopathy for Xanthelasma: Lipids First, Not Calc" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Xanthelasma: Lipids First, Not Calc</h2>
+          <p>Homeopathic medicine for xanthelasma is sold as Calcarea, Allium sativa or “liver salts.” Xanthelasma palpebrarum is a lipid deposit in eyelid skin.…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/stramonium-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/stramonium-uses/images/stramonium-datura-pod-globules.webp" alt="Stramonium 30 Uses: Night Terrors vs Datura Poison" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Stramonium 30 Uses: Night Terrors vs Datura Poison</h2>
+          <p>Stramonium 30 is the usual home potency of Datura stramonium (jimsonweed, thorn apple). Homeopaths classically give it for night terrors, fear of the…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/symphytum-officinale-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/symphytum-officinale-uses/images/symphytum-cast-globules.webp" alt="Symphytum 30: Bone Injury Picture, Not Comfrey Tea" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Symphytum 30: Bone Injury Picture, Not Comfrey Tea</h2>
+          <p>Symphytum officinale 30 is the usual home potency of comfrey (“knitbone”). Homeopaths classically give it when bone is broken, bruised, or…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-diarrhea-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="How To Treat Diarrhea With Homeopathy?" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>How To Treat Diarrhea With Homeopathy?</h2>
+          <p>What is Diarrhea? Diarrhea is commonly described as passing more than three loose bowel movements in a single day. It can be categorized based on its…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/jaborandi-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/jaborandi-uses/images/jaborandi-hairbrush-dropper-globules.webp" alt="Jaborandi Q Uses: Hair, Sweat, Dose, Risks" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Jaborandi Q Uses: Hair, Sweat, Dose, Risks</h2>
+          <p>Jaborandi (Pilocarpus species) is the plant that yields pilocarpine — a real prescription drug for dry mouth and glaucoma. Indian homeopathy shelves…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/spongia-tosta-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/spongia-tosta-uses/images/spongia-roasted-sponge-steam-globules.webp" alt="Spongia Tosta 30: Uses, Dose, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Spongia Tosta 30: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Spongia tosta is roasted sea sponge, sold in India as 30C and 200C pellets and as a mother tincture (Q). Its classical homeopathic…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-dandruff-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-dandruff-with-homeopathy/images/dandruff-medicated-shampoo-comb.webp" alt="Homeopathic Medicine for Dandruff: Ketoconazole First" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for Dandruff: Ketoconazole First</h2>
+          <p>Homeopathic medicine for dandruff is chosen on the scalp picture — Graphites when flakes are sticky and the skin cracks, Sulphur when it burns and…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-ringworm-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-ringworm-with-homeopathy/images/How-To-Treat-Ringworm-With-Homeopathy.png" alt="How To Treat Ringworm With Homeopathy?"></div>
+        <div class="blog-card-body">
+          <h2>How To Treat Ringworm With Homeopathy?</h2>
+          <p>Summary: While homeopathic treatment for ringworm has shown promising results in treating ringworm, it’s important to note that severe or persistent…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/ipecacuanha-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/ipecacuanha-uses/images/ipecacuanha-basin-globules.webp" alt="Ipecacuanha 30 Uses: Persistent Nausea, Not Ipecac" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Ipecacuanha 30 Uses: Persistent Nausea, Not Ipecac</h2>
+          <p>Ipecacuanha 30 is the usual home potency of ipecac root (Carapichea ipecacuanha). Homeopaths classically give it when nausea is constant, vomiting…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/staphysagria-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/staphysagria-uses/images/staphysagria-delphinium-globules.webp" alt="Staphysagria 30: Anger, Stinging Urine, After Cuts" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Staphysagria 30: Anger, Stinging Urine, After Cuts</h2>
+          <p>Staphysagria 30 is prepared from Delphinium staphisagria (stavesacre). Homeopaths classically give it for ailments from insult and suppressed anger,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-psoriasis-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-psoriasis-with-homeopathy/images/psoriasis-moisturizer-routine.webp" alt="Homeopathic Medicine for Psoriasis: Limits, Red Flags" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for Psoriasis: Limits, Red Flags</h2>
+          <p>Homeopathic medicine for psoriasis is picture-matching — dry burning plaques that want to scratch until they bleed…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-uric-acid-pain-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-uric-acid-pain-with-homeopathy/images/Uric-Acid-Pain.png" alt="How To Treat Uric Acid Pain with Homeopathy?"></div>
+        <div class="blog-card-body">
+          <h2>How To Treat Uric Acid Pain with Homeopathy?</h2>
+          <p>Summary: Homeopathic Treatment for Uric Acid Pain include Colchicum, Lycopodium and benzoicum acidum for high uric acid levels. Uric acid pain is…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/robinia-pseudacacia-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/robinia-pseudacacia-uses/images/robinia-false-acacia-flowers.webp" alt="Robinia 30 Uses, Dosage &amp; Side Effects | Pseudacacia Q" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Robinia 30 Uses, Dosage &amp; Side Effects | Pseudacacia Q</h2>
+          <p>Robinia Pseudacacia, sold as Robinia 30, is a homeopathic remedy classically indicated for hyperacidity: intensely sour belching and vomiting,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-lipoma-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-lipoma-with-homeopathy/images/lipoma-exam-table.webp" alt="Homeopathic Medicine for Lipoma: What It Cannot Do" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for Lipoma: What It Cannot Do</h2>
+          <p>Homeopathic medicine for lipoma has not been shown to shrink or prevent benign fatty lumps. A typical lipoma is soft, doughy, mobile, usually under 5…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/viscum-album-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/viscum-album-uses/images/viscum-mistletoe-bp-cuff-globules.webp" alt="Viscum Album 30: Uses, Dose, Side Effects, Mistletoe" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Viscum Album 30: Uses, Dose, Side Effects, Mistletoe</h2>
+          <p>Short answer: Homeopathic Viscum album is made from European mistletoe (Viscum album L.) and is sold in India mostly as 30C or 200C pellets, with a…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/berberis-aquifolium-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/berberis-aquifolium-uses/images/berberis-aquifolium-leaves.webp" alt="Berberis Aquifolium Cream, 30 &amp; Q: Uses, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Berberis Aquifolium Cream, 30 &amp; Q: Uses, Side Effects</h2>
+          <p>The side effects of Berberis Aquifolium depend on the form. The mother tincture (Q) can cause nausea, gastric burning, and stinging if applied…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/benzoic-acid-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Benzoicum Acidum 30: Uses, Urine Smell, Gout, Side Effects" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Benzoicum Acidum 30: Uses, Urine Smell, Gout, Side Effects</h2>
+          <p>Short answer: Homeopathic Benzoicum acidum (benzoic acid) is sold as 30C, 200C and 1M pellets, and by some makers as a mother tincture. Boericke&#039;s…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/enzoic-acid-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Benzoic Acid: Uses, Dosage, Side Effects, Composition, and More" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Benzoic Acid: Uses, Dosage, Side Effects, Composition, and More</h2>
+          <p>What is Benzoic Acid? Benzoic acid is a naturally occurring organic compound with the chemical formula C6H5COOH. It is a white, crystalline solid…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-homeopathy-can-help-with-weight-loss">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-homeopathy-can-help-with-weight-loss/images/weight-loss-walking-shoes-scale.webp" alt="Homeopathy and Weight Loss: Diet, Not Calc Carb 30" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy and Weight Loss: Diet, Not Calc Carb 30</h2>
+          <p>Homeopathy for weight loss is marketed as Calcarea carbonica, Phytolacca, Fucus or “thyroid salts.” No reliable trial shows a 30C produces clinically…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/chamomilla-homeopathic-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/chamomilla-homeopathic-uses/images/chamomilla-teething-daisies-globules.webp" alt="Chamomilla 30 and Q: Uses, Dose, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Chamomilla 30 and Q: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Homeopathic Chamomilla is made from German chamomile (Matricaria chamomilla) and sold as 30C, 200C, 1M and mother tincture (Q).…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-back-pain-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-back-pain-with-homeopathy/images/back-pain-walking-not-bedrest.webp" alt="Homeopathy for Back Pain: Stay Active, Know Red Flags" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Back Pain: Stay Active, Know Red Flags</h2>
+          <p>Homeopathic medicine for back pain is chosen on how the back wants to move — Rhus tox when it is stiff then eases on walking, Bryonia when every turn…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-vitamin-d-deficiency-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-vitamin-d-deficiency-with-homeopathy/images/vitamin-d-sunlight-lab.webp" alt="Homeopathy for Vitamin D Deficiency: IU, Not Calc 6X" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Vitamin D Deficiency: IU, Not Calc 6X</h2>
+          <p>Homeopathic medicine for vitamin D deficiency cannot raise 25-hydroxyvitamin D. Deficiency is treated with vitamin D2 or D3 in international units —…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-warts-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-warts-with-homeopathy/images/warts-salicylic-acid-file.webp" alt="Homeopathy for Warts: HPV, Salicylic Acid, Thuja 30" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Warts: HPV, Salicylic Acid, Thuja 30</h2>
+          <p>Homeopathic medicine for warts is classically Thuja, Nitric acid, Causticum, Antimonium crudum. Warts are human papillomavirus in skin.: soak, file,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/rhus-toxicodendron-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/rhus-toxicodendron-uses/images/rhus-tox-walking-shoes-globules.webp" alt="Rhus Tox 30 Uses: Stiff Joints Better Motion, Rash" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Rhus Tox 30 Uses: Stiff Joints Better Motion, Rash</h2>
+          <p>Rhus toxicodendron 30 (poison ivy, now Toxicodendron radicans) is the usual home potency for a restless, rusty-gate joint or muscle — worse on first…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/borax-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/borax-uses/images/borax-mouth-care-globules.webp" alt="Borax 30 Uses: Mouth Ulcers, Dose, Risks" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Borax 30 Uses: Mouth Ulcers, Dose, Risks</h2>
+          <p>Short answer: Homeopathic Borax (Borax veneta) is sodium borate, the same chemical as laundry borax, sold as 30C pellets. Boericke’s picture is…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/hydrastis-canadensis-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/hydrastis-canadensis-uses/images/hydrastis-goldenseal-root.webp" alt="Hydrastis Canadensis Q Uses: Mucus, Dose, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Hydrastis Canadensis Q Uses: Mucus, Dose, Side Effects</h2>
+          <p>Hydrastis canadensis (goldenseal) is classically given for thick, yellow, ropy mucus — post-nasal drip, a coated tongue, and a stomach that feels…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-nightfall-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-nightfall-with-homeopathy/images/nightfall-calm-morning-window.webp" alt="Nightfall and Homeopathy: Normal, Not a ‘Vital Loss’" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Nightfall and Homeopathy: Normal, Not a ‘Vital Loss’</h2>
+          <p>Homeopathic medicine for nightfall (nocturnal emission) is marketed to ashamed teenagers as Selenium, Acidum phos or “vitality salts.” Involuntary…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/ginkgo-biloba-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/ginkgo-biloba-uses/images/ginkgo-fan-leaves-pills-globules.webp" alt="Ginkgo Biloba Q: Uses, Dose, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Ginkgo Biloba Q: Uses, Dose, Side Effects</h2>
+          <p>Short answer: In homeopathy, Ginkgo biloba usually means the mother tincture (Q), or 30C and 200C pellets, made from the leaves of the maidenhair…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/ruta-graveolens-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/ruta-graveolens-uses/images/ruta-graveolens-wrist-brace-globules.webp" alt="Ruta 30 Uses: Sprains, Tendons, Eye Strain, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Ruta 30 Uses: Sprains, Tendons, Eye Strain, Side Effects</h2>
+          <p>Ruta graveolens 30 is the usual home potency of garden rue (Ruta graveolens). Homeopaths classically give it for strained tendons, bruised…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-conjunctivitis-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-conjunctivitis-with-homeopathy/images/conjunctivitis-handwashing-no-sharing.webp" alt="Homeopathy for Conjunctivitis: Hygiene, Not Q Drops" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Conjunctivitis: Hygiene, Not Q Drops</h2>
+          <p>Homeopathic medicine for conjunctivitis is chosen on the eye picture — Belladonna when it is sudden, dry-hot and photophobic, Apis when lids are…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-cold-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="How To Treat Cold With Homeopathy?" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>How To Treat Cold With Homeopathy?</h2>
+          <p>Summary: Homeopathic Treatment for Cold offers a natural approach to managing symptoms like runny nose, sneezing, and congestion. Remedies such as…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/hydrocotyle-asiatica-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/hydrocotyle-asiatica-uses/images/hydrocotyle-gotu-kola.webp" alt="Hydrocotyle Asiatica Q &amp; 30: Homeopathic Uses, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Hydrocotyle Asiatica Q &amp; 30: Homeopathic Uses, Side Effects</h2>
+          <p>Hydrocotyle asiatica is the homeopathic name for the plant now called Centella asiatica, better known as gotu kola or Indian pennywort. Homeopaths…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-zinc-deficiency-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-zinc-deficiency-with-homeopathy/images/zinc-foods-pumpkin-seeds.webp" alt="Homeopathy for Zinc Deficiency: 20–40 mg, Not Zincum" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Zinc Deficiency: 20–40 mg, Not Zincum</h2>
+          <p>Homeopathic medicine for zinc deficiency is a mismatch of units. Adults with confirmed deficiency are often treated with 20–40 mg elemental zinc…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-snoring-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-snoring-with-homeopathy/images/snoring-cpap-nightstand.webp" alt="Homeopathy for Snoring: Pictures, Not a CPAP Substitute" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Snoring: Pictures, Not a CPAP Substitute</h2>
+          <p>Homeopathic medicine for snoring is chosen on a stuffed-nose or flabby-palate story — Sambucus when the child snorts with a blocked nose, Opium in…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-open-pores-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-open-pores-with-homeopathy/images/open-pores-cleanser-sunscreen.webp" alt="Homeopathy for Open Pores: Pictures, Not a Pore Drug" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Open Pores: Pictures, Not a Pore Drug</h2>
+          <p>Homeopathic medicine for open pores is chosen on the oily, pimple, or sweaty picture — Sulphur when heat and washing aggravate, Calcarea sulphurica…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-stomach-pain-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-stomach-pain-with-homeopathy/images/stomach-pain-when-to-er.webp" alt="Homeopathy for Stomach Pain: Red Flags Before Nux 30" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Stomach Pain: Red Flags Before Nux 30</h2>
+          <p>Homeopathic medicine for stomach pain is chosen on pattern — spice and ineffectual stool, burning night acid, colic that doubles you up — not as a…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/cocculus-indicus-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/cocculus-indicus-uses/images/2.webp" alt="Cocculus Indicus 30: Uses, Vertigo, Dose, Side Effects" width="1200" height="1200"></div>
+        <div class="blog-card-body">
+          <h2>Cocculus Indicus 30: Uses, Vertigo, Dose, Side Effects</h2>
+          <p>Short answer: Homeopathic Cocculus indicus is made from the dried berries of Anamirta cocculus (Indian berry, fish berry) and is sold in India mostly…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-anxiety-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="How To Treat Anxiety With Homeopathy?" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>How To Treat Anxiety With Homeopathy?</h2>
+          <p>What is Anxiety? Anxiety is a feeling of worry, fear, or unease about something that might happen in the future. It’s a normal emotional response…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-eczema-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-eczema-with-homeopathy/images/How-To-Treat-Eczema-With-Homeopathy.png" alt="How To Treat Eczema With Homeopathy?"></div>
+        <div class="blog-card-body">
+          <h2>How To Treat Eczema With Homeopathy?</h2>
+          <p>Summary: Homeopathic treatment for eczema uses remedies like Sulphur, Graphites, and Rhus Toxicodendron to reduce inflammation, itching, and dryness.…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/coca-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Coca 30: Uses, Altitude Sickness, Dose, Side Effects" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Coca 30: Uses, Altitude Sickness, Dose, Side Effects</h2>
+          <p>Short answer: Homeopathic Coca is made from the leaf of Erythroxylum coca, the Andean shrub whose leaf contains cocaine and related alkaloids. In…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/holarrhena-antidysenterica-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/holarrhena-antidysenterica-uses/images/holarrhena-kurchi-bark.webp" alt="Holarrhena Q Uses: Dysentery Picture, Dose, Risks" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Holarrhena Q Uses: Dysentery Picture, Dose, Risks</h2>
+          <p>Holarrhena antidysenterica (kurchi, kutaja, Tellicherry bark) is the Indian tree whose bark alkaloids, especially conessine, were studied for amoebic…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/sambucus-nigra-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/sambucus-nigra-uses/images/sambucus-cooked-elderberry-syrup.webp" alt="Sambucus Nigra 30 &amp; Q: Uses, Dose, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Sambucus Nigra 30 &amp; Q: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Homeopathic Sambucus nigra (elder) is a plant remedy sold in India as dilutions such as 30C and 200C, and as a mother tincture (Q).…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-frozen-shoulder-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-frozen-shoulder-with-homeopathy/images/frozen-shoulder-pendulum-exercise.webp" alt="Homeopathy for Frozen Shoulder: Start With Physio First" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Frozen Shoulder: Start With Physio First</h2>
+          <p>Homeopathic medicine for frozen shoulder is chosen on pain versus stiffness — Rhus tox when it is worse rest then eases on motion — not as a drug…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-urticaria-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-urticaria-with-homeopathy/images/urticaria-cool-cloth-water.webp" alt="Homeopathy for Urticaria: Pictures, Not an Antihistamine" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Urticaria: Pictures, Not an Antihistamine</h2>
+          <p>Homeopathic medicine for urticaria is chosen on the welt — Apis when burning-stinging swellings are better for cold, Urtica when it looks like nettle…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/rumex-crispus-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/rumex-crispus-uses/images/rumex-yellow-dock-cold-window.webp" alt="Rumex Crispus 30: Uses, Dose, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Rumex Crispus 30: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Homeopathic Rumex crispus is made from the fresh root of Rumex crispus (curly dock, yellow dock) and is sold in India mostly as 30C or…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/gelsemium-sempervirens-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/gelsemium-sempervirens-uses/images/gelsemium-flu-thermometer-globules.webp" alt="Gelsemium 30 Uses: Flu Heaviness, Exam Nerves, Safety" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Gelsemium 30 Uses: Flu Heaviness, Exam Nerves, Safety</h2>
+          <p>Gelsemium sempervirens 30 is the usual home potency of yellow jasmine (Carolina jessamine). Homeopaths classically give it for drowsy, trembling,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-pcod-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-pcod-with-homeopathy/images/How-To-Treat-PCOD-With-Homeopathy.png" alt="How To Treat PCOD With Homeopathy?"></div>
+        <div class="blog-card-body">
+          <h2>How To Treat PCOD With Homeopathy?</h2>
+          <p>Summary: By focusing on individual symptoms and constitution, homeopathic treatment for PCOD can help regulate menstrual cycles, reduce cyst…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/tellurium-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/tellurium-uses/images/tellurium-ear-cotton-globules.webp" alt="Tellurium 30 Uses: Ringworm Dose, Ears, Risks" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Tellurium 30 Uses: Ringworm Dose, Ears, Risks</h2>
+          <p>Short answer: Tellurium metallicum is the homeopathic remedy most searched for circular, ring-shaped skin eruptions (ringworm / tinea-type pictures)…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/cydonia-vulgaris-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/cydonia-vulgaris-uses/images/cydonia-quince-fruit.webp" alt="Cydonia Vulgaris Q Uses: Dose, Stamina Claims, Risks" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Cydonia Vulgaris Q Uses: Dose, Stamina Claims, Risks</h2>
+          <p>Cydonia vulgaris is quince — the hard yellow fruit also called bihi or safarjal. Indian chemists sell the mother tincture as a stamina and “male…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/damiana-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/damiana-uses/images/damiana-leaves-globules.webp" alt="Damiana Q &amp; 30 Uses: Libido Claims, Not an ED Drug" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Damiana Q &amp; 30 Uses: Libido Claims, Not an ED Drug</h2>
+          <p>Damiana Q is a mother tincture of Turnera diffusa (damiana leaf). Homeopaths classically give it for sexual debility with nervous exhaustion, not as…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/ocimum-sanctum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/ocimum-sanctum-uses/images/ocimum-sanctum-tulsi-tincture.webp" alt="Ocimum Sanctum Q (Tulsi): Cough Pictures, Pregnancy" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Ocimum Sanctum Q (Tulsi): Cough Pictures, Pregnancy</h2>
+          <p>Ocimum sanctum Q is a mother tincture of holy basil / tulsi (Ocimum tenuiflorum, syn. O. sanctum). Indian chemists sell it for dry cough, colds and…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/sabina-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/sabina-uses/images/sabina-juniper-twigs-globules.webp" alt="Sabina 30 Uses: Heavy Bright-Red Periods, Plant Poison" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Sabina 30 Uses: Heavy Bright-Red Periods, Plant Poison</h2>
+          <p>Sabina 30 is the usual home potency of Juniperus sabina (savin juniper). Homeopaths classically give it for bright-red uterine bleeding in gushes,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/lycopodium-clavatum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/lycopodium-clavatum-uses/images/lycopodium-club-moss.webp" alt="Lycopodium Clavatum 30, 200, 1M: Uses, Dosage, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Lycopodium Clavatum 30, 200, 1M: Uses, Dosage, Side Effects</h2>
+          <p>Lycopodium clavatum, prepared from the spores of club moss, is one of homeopathy&#039;s great polychrest remedies. It is classically indicated for…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/hamamelis-virginica-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/hamamelis-virginica-uses/images/hamamelis-witch-hazel.webp" alt="Hamamelis Q &amp; 30: Witch Hazel, Piles, Varicose Veins" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Hamamelis Q &amp; 30: Witch Hazel, Piles, Varicose Veins</h2>
+          <p>Hamamelis virginica is witch hazel in homeopathic dress. The three products people mix up are not the same: drugstore witch-hazel distillate (a…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/terminalia-arjuna-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Terminalia Arjuna Q, 30: Uses, Dose, Side Effects" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Terminalia Arjuna Q, 30: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Terminalia arjuna (arjun) is the bark of a large Indian river-bank tree. Ayurveda has long used it as a heart tonic, and Indian…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/foeniculum-vulgare-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Foeniculum Vulgare Q Uses: Gas, Colic, Lactation, Risks" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Foeniculum Vulgare Q Uses: Gas, Colic, Lactation, Risks</h2>
+          <p>Short answer: Foeniculum vulgare is fennel. In homeopathy it is a minor remedy sold as a mother tincture (Q) and as 30C or 200C pellets, listed for…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-ed-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-ed-with-homeopathy/images/ed-bp-cuff-morning-walk.webp" alt="Homeopathy for Erectile Dysfunction: Not a PDE5 Drug" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Erectile Dysfunction: Not a PDE5 Drug</h2>
+          <p>Homeopathic medicine for erectile dysfunction has not been shown to produce a reliable erection the way PDE5 inhibitors (sildenafil, tadalafil,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-vitiligo-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-vitiligo-with-homeopathy/images/How-To-Treat-Vitiligo-With-Homeopathy.png" alt="How To Treat Vitiligo With Homeopathy?"></div>
+        <div class="blog-card-body">
+          <h2>How To Treat Vitiligo With Homeopathy?</h2>
+          <p>Summary: Vitiligo is an autoimmune disorder with no known cure, but homeopathic treatment has been proven to be effective in slowing down the…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-varicose-veins-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-varicose-veins-with-homeopathy/images/varicose-compression-stockings.webp" alt="Homeopathy for Varicose Veins: Pictures, Not Ablation" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Varicose Veins: Pictures, Not Ablation</h2>
+          <p>Homeopathic medicine for varicose veins is chosen on aching, bruised, congested legs — Hamamelis when veins feel sore and bruised, Pulsatilla when…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/calendula-officinalis-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/calendula-officinalis-uses/images/calendula-marigold-gauze-tincture.webp" alt="Calendula Officinalis Q and 30: Uses, Dose, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Calendula Officinalis Q and 30: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Calendula officinalis (pot marigold) is a classical homeopathic remedy used mostly on the skin — as a diluted mother tincture, lotion…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/graphites-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/graphites-uses/images/graphites-homeopathic-tablets.webp" alt="Graphites 30 &amp; 200: Sticky Eczema, Dosage, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Graphites 30 &amp; 200: Sticky Eczema, Dosage, Side Effects</h2>
+          <p>Graphites 30 is the usual home potency of Hahnemann&#039;s carbon, prepared from graphite (plumbago). Homeopaths classically give it for sticky,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/cantharis-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/cantharis-uses/images/cantharis-vesicatoria-globules.webp" alt="Cantharis 30 Uses: Burning Urine, Burns, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Cantharis 30 Uses: Burning Urine, Burns, Side Effects</h2>
+          <p>Cantharis 30 is the usual home potency of Spanish fly (Lytta vesicatoria, still labelled Cantharis vesicatoria). Homeopaths classically give it for…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/ledum-palustre-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/ledum-palustre-uses/images/ledum-palustre-globules-first-aid.webp" alt="Ledum 30 Uses: Insect Bites, Punctures, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Ledum 30 Uses: Insect Bites, Punctures, Side Effects</h2>
+          <p>Ledum palustre 30 is the usual home potency of marsh tea (Rhododendron tomentosum, once Ledum palustre). Homeopaths classically give it for puncture…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/hepar-sulphur-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/hepar-sulphur-uses/images/hepar-sulphur-tablets.webp" alt="Hepar Sulphur 30, 200 &amp; 1M: Uses, Dosage, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Hepar Sulphur 30, 200 &amp; 1M: Uses, Dosage, Side Effects</h2>
+          <p>Hepar Sulphur (Hepar sulphuris calcareum) is a homeopathic remedy made by calcining oyster-shell lime with flowers of sulphur. It is classically…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/wiesbaden-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/wiesbaden-uses/images/wiesbaden-mineral-water-hairbrush.webp" alt="Wiesbaden 30 Uses: Hair Fall, Nails, Not Spa Water" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Wiesbaden 30 Uses: Hair Fall, Nails, Not Spa Water</h2>
+          <p>Wiesbaden 30 is a homeopathic preparation of thermal mineral water from Wiesbaden (Fontes Mattiaci), a sodium-chloride spring town in Germany. Indian…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/raphanus-sativus-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Raphanus Sativus Q &amp; 30: Uses, Dose, Side Effects" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Raphanus Sativus Q &amp; 30: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Raphanus sativus (black radish) is a classical homeopathic remedy mainly for stuck gas and a swollen, drum-tight abdomen — the old-book…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/dulcamara-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/dulcamara-uses/images/dulcamara-rain-window-globules.webp" alt="Dulcamara 30 Uses: Cold-Damp Dose, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Dulcamara 30 Uses: Cold-Damp Dose, Side Effects</h2>
+          <p>Short answer: Dulcamara (Solanum dulcamara, bittersweet nightshade) is a homeopathic remedy classically chosen when symptoms start or worsen after…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/eupatorium-perfoliatum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/eupatorium-perfoliatum-uses/images/eupatorium-boneset-flowers.webp" alt="Eupatorium Perfoliatum 30: Flu Aches, Dose, Dengue" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Eupatorium Perfoliatum 30: Flu Aches, Dose, Dengue</h2>
+          <p>Eupatorium perfoliatum (boneset) is classically given for fever with aching as if the bones were broken — influenza-type soreness, thirst, and…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/natrum-phosphoricum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/natrum-phosphoricum-uses/images/natrum-phosphoricum-tablets.webp" alt="Natrum Phosphoricum 6X: Sour Acidity, Dose, Limits" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Natrum Phosphoricum 6X: Sour Acidity, Dose, Limits</h2>
+          <p>Natrum phosphoricum 6X is Schüssler’s tissue salt of sodium phosphate, classically given for sour belching, sour vomiting, and a yellow creamy coat…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/yohimbinum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Yohimbinum Q &amp; 30 Uses, Dose, Side Effects" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Yohimbinum Q &amp; 30 Uses, Dose, Side Effects</h2>
+          <p>Short answer: Yohimbinum is the homeopathic remedy made from yohimbine, the alkaloid of yohimbe bark (Pausinystalia johimbe). Classically it is…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/belladonna-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/belladonna-uses/images/belladonna-nightshade-thermometer-globules.webp" alt="Belladonna 30 Uses: Sudden Fever vs Deadly Nightshade" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Belladonna 30 Uses: Sudden Fever vs Deadly Nightshade</h2>
+          <p>Belladonna 30 is the usual home potency of deadly nightshade (Atropa belladonna). Homeopaths classically give it for sudden, bright-red, throbbing,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/silicea-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/silicea-uses/images/silicea-quartz-tablets.webp" alt="Silicea 6X and 30 Uses: Boils, Splinters, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Silicea 6X and 30 Uses: Boils, Splinters, Side Effects</h2>
+          <p>Silicea (silica, Silicea terra) is flint or quartz, triturated with lactose. Homeopaths classically give it when every little injury suppurates,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/equisetum-hyemale-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/equisetum-hyemale-uses/images/equisetum-horsetail-globules.webp" alt="Equisetum Hyemale 30: Bladder Urging, Dose, Q Risk" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Equisetum Hyemale 30: Bladder Urging, Dose, Q Risk</h2>
+          <p>Homeopaths classically give it for constant bladder fullness, urging that produces only a few drops, pain not better after passing urine, and some…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-vertigo-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-vertigo-with-homeopathy/images/vertigo-epley-pillow.webp" alt="Homeopathy for Vertigo: Epley First, Not Cocculus 30" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Vertigo: Epley First, Not Cocculus 30</h2>
+          <p>Homeopathic medicine for vertigo is sold as Cocculus, Conium, Gelsemium or “labyrinth drops.” The room spinning is often benign paroxysmal positional…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-anal-fissures-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-anal-fissures-with-homeopathy/images/anal-fissure-fiber-sitz-setup.webp" alt="Homeopathy for Anal Fissures: Fiber Before Pellets" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Anal Fissures: Fiber Before Pellets</h2>
+          <p>Homeopathic medicine for anal fissures is chosen on the tear’s character — Nitric acid when cracks splinter and bleed, Graphites when the skin is…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-b12-deficiency-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-b12-deficiency-with-homeopathy/images/b12-foods-and-lab-report.webp" alt="Homeopathy for B12 Deficiency: Injections, Not China" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for B12 Deficiency: Injections, Not China</h2>
+          <p>Homeopathic medicine for B12 deficiency is a category error. Vitamin B12 deficiency is treated with vitamin B12 — intramuscular…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/natrum-muriaticum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/natrum-muriaticum-uses/images/natrum-muriaticum-tablets.webp" alt="Natrum Muriaticum 6X &amp; 30: Headache, Grief, Dose" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Natrum Muriaticum 6X &amp; 30: Headache, Grief, Dose</h2>
+          <p>Natrum muriaticum is sodium chloride — table salt — used as a tissue salt and a constitutional remedy. The classical picture is a hammering headache,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-osteoarthritis-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-osteoarthritis-with-homeopathy/images/osteoarthritis-walking-shoes-band.webp" alt="Homeopathy for Osteoarthritis: Pictures, Not Cartilage" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Osteoarthritis: Pictures, Not Cartilage</h2>
+          <p>Homeopathic medicine for osteoarthritis is chosen on what the joint wants — Rhus tox when it is stiff then eases on motion, Bryonia when every step…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/sabal-serrulata-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/sabal-serrulata-uses/images/sabal-saw-palmetto-berries.webp" alt="Sabal Serrulata Q vs 30C: Prostate, Dose, Evidence" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Sabal Serrulata Q vs 30C: Prostate, Dose, Evidence</h2>
+          <p>Sabal serrulata is Serenoa repens (saw palmetto, sabal). Boericke used fresh-berry tincture for prostatic enlargement pictures, night urine, and a…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/carduus-marianus-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/carduus-marianus-uses/images/carduus-marianus-milk-thistle.webp" alt="Carduus Marianus Q Uses: Liver, Dose, Silymarin Limits" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Carduus Marianus Q Uses: Liver, Dose, Silymarin Limits</h2>
+          <p>Carduus marianus is milk thistle (Silybum marianum). Homeopaths classically give the tincture for a sore, congested liver, left lobe sensitive,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/sarsaparilla-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Sarsaparilla 30, 200 &amp; Q: Uses, Dose, Side Effects" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Sarsaparilla 30, 200 &amp; Q: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Homeopathic Sarsaparilla is made from the dried root of a Smilax plant and is sold in India as Q (mother tincture) and as 6C, 30C, 200C…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/stellaria-media-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Stellaria Media Q and 30: Uses, Dose, Side Effects" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Stellaria Media Q and 30: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Stellaria media is chickweed, a common garden weed. In homeopathy the fresh herb is sold as a mother tincture (Q) and as dilutions such…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/alfalfa-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Alfalfa Q Uses: Appetite Tonic, Dose, Side Effects" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Alfalfa Q Uses: Appetite Tonic, Dose, Side Effects</h2>
+          <p>Short answer: Alfalfa (Medicago sativa, lucerne) is a homeopathic nutritive tonic: older materia medica lists it for poor appetite, thinness and…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/drosera-rotundifolia-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/drosera-rotundifolia-uses/images/drosera-sundew-nightstand-globules.webp" alt="Drosera 30 Uses: Night Cough Picture, Not Pertussis" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Drosera 30 Uses: Night Cough Picture, Not Pertussis</h2>
+          <p>Drosera rotundifolia 30 is the usual home potency of round-leaved sundew. Homeopaths classically give it for a spasmodic, barking cough in fits,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-uterine-fibroids-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-uterine-fibroids-with-homeopathy/images/uterine-fibroids-ultrasound-notebook.webp" alt="Homeopathic Medicine for Fibroids: What It Cannot Do" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for Fibroids: What It Cannot Do</h2>
+          <p>Homeopathic medicine for uterine fibroids does not shrink leiomyomas, stop heavy bleeding on a reliable schedule, or replace ultrasound, iron,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/anacardium-orientale-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/anacardium-orientale-uses/images/anacardium-marking-nut-globules.webp" alt="Anacardium Orientale 30 Uses: Exam Nerves, Two Wills" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Anacardium Orientale 30 Uses: Exam Nerves, Two Wills</h2>
+          <p>Anacardium orientale 30 is the usual home potency of marking nut (Semecarpus anacardium, bhilawa). Homeopaths classically give it for exam funk,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-tinnitus-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-tinnitus-with-homeopathy/images/tinnitus-hearing-test-headphones.webp" alt="Homeopathy for Tinnitus: Start With a Hearing Test" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Tinnitus: Start With a Hearing Test</h2>
+          <p>Homeopathic medicine for tinnitus has not been shown to switch off phantom sound the way treating wax, otitis, or sudden sensorineural hearing loss…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-urine-infection-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-urine-infection-with-homeopathy/images/uti-water-glass-bathroom.webp" alt="Homeopathic Medicine for UTI: Cantharis, Red Flags" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for UTI: Cantharis, Red Flags</h2>
+          <p>Homeopathic medicine for urine infection is chosen on the burn and the urge — Cantharis when every drop scalds — not as a proven antibiotic.…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/calcarea-carbonica-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/calcarea-carbonica-uses/images/calcarea-carbonica-oyster-shell-tablets.webp" alt="Calcarea Carbonica 30: Chilly Child, Sweat, Bone Picture" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Calcarea Carbonica 30: Chilly Child, Sweat, Bone Picture</h2>
+          <p>Calcarea carbonica 30 is the usual home potency of middle layer of oyster shell (Hahnemann’s Calcarea). Homeopaths classically give it to a chilly,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/antimonium-crudum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/antimonium-crudum-uses/images/antimonium-crudum-stibnite-globules.webp" alt="Antimonium Crudum 30: White Tongue and Horny Warts" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Antimonium Crudum 30: White Tongue and Horny Warts</h2>
+          <p>Antimonium crudum 30 is the usual home potency of antimony trisulfide (stibnite, black sulphide of antimony). Homeopaths classically give it for a…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/cephalandra-indica-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/cephalandra-indica-uses/images/cephalandra-ivy-gourd-tincture.webp" alt="Cephalandra Indica Q: Ivy Gourd, Not Daily Insulin" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Cephalandra Indica Q: Ivy Gourd, Not Daily Insulin</h2>
+          <p>Cephalandra indica Q is a mother tincture of ivy gourd (Coccinia grandis / Coccinia indica, kundru, telakucha). Indian homeopathy borrowed it from…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/antimonium-tartaricum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/antimonium-tartaricum-uses/images/antimonium-tartaricum-globules.webp" alt="Antimonium Tart 30: Rattling Cough, Dose, Poison Risk" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Antimonium Tart 30: Rattling Cough, Dose, Poison Risk</h2>
+          <p>Antimonium tartaricum 30 is the usual home potency of tartar emetic (antimony potassium tartrate). Homeopaths classically give it when the chest is…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/caladium-seguinum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Caladium 30 Uses: Itch, ED Picture, Risks" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Caladium 30 Uses: Itch, ED Picture, Risks</h2>
+          <p>Short answer: Caladium seguinum is dumb cane (Dieffenbachia seguine), not “mother-of-millions.” Homeopathic 30C is the product people mean.…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/sepia-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/sepia-uses/images/sepia-cuttlefish-ink.webp" alt="Sepia 30, 200 &amp; 1M Uses: Periods, Menopause" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Sepia 30, 200 &amp; 1M Uses: Periods, Menopause</h2>
+          <p>Sepia is prepared from cuttlefish ink. The classical picture is a person — often a woman — who is indifferent to the family she usually loves,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/croton-tiglium-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/croton-tiglium-uses/images/croton-oil-seeds-globules.webp" alt="Croton Tiglium 30: Uses, Eczema, Diarrhoea, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Croton Tiglium 30: Uses, Eczema, Diarrhoea, Side Effects</h2>
+          <p>Short answer: Homeopathic Croton tiglium is made from the seeds of Croton tiglium (purging croton, jamalgota) and is sold in India mostly as 30C or…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-reduce-cholesterol-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-reduce-cholesterol-with-homeopathy/images/cholesterol-lipid-report-food.webp" alt="Homeopathic Medicine for Cholesterol: What It Cannot Do" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for Cholesterol: What It Cannot Do</h2>
+          <p>Homeopathic medicine for cholesterol does not lower LDL in a proven way and must not replace a statin your cardiologist prescribed. High cholesterol…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/best-homeopathic-doctor-kanpur">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/best-homeopathic-doctor-kanpur/images/kanpur-kotwali.webp" alt="How to Choose a Homeopathic Doctor in Kanpur" width="1200" height="1604"></div>
+        <div class="blog-card-body">
+          <h2>How to Choose a Homeopathic Doctor in Kanpur</h2>
+          <p>No government body ranks homeopathic doctors in Kanpur, so every &quot;Top 10&quot; list you just scrolled past is advertising. The one check that does work is…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/biochemic-tissue-salts-guide">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/biochemic-tissue-salts-guide/images/biochemic-tissue-salts.webp" alt="12 Biochemic Tissue Salts: Uses, Dosage, Side Effects" width="1200" height="988"></div>
+        <div class="blog-card-body">
+          <h2>12 Biochemic Tissue Salts: Uses, Dosage, Side Effects</h2>
+          <p>Biochemic tissue salts are twelve mineral compounds. Each one is ground with milk sugar and pressed into a small tablet. A German doctor named…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/homeopathy-mother-tincture-guide">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/homeopathy-mother-tincture-guide/images/mother-tinctures-bottles.webp" alt="Mother Tincture (Q): Drops, Alcohol and Safety" width="1200" height="1295"></div>
+        <div class="blog-card-body">
+          <h2>Mother Tincture (Q): Drops, Alcohol and Safety</h2>
+          <p>A bottle marked Q is a mother tincture. It is not a homeopathic dilution. It is a full-strength alcohol extract of the plant, and the plant&#039;s…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/homeopathy-potency-guide">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/homeopathy-potency-guide/images/potency-labelled-vials.webp" alt="Homeopathy Potency Guide: 6X, 30, 200, 1M &amp; Q" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy Potency Guide: 6X, 30, 200, 1M &amp; Q</h2>
+          <p>The number on your bottle counts dilution steps. It is not a dose. A bigger number means the medicine was diluted more, not that it is stronger. 6X…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/homeopathy-side-effects">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/homeopathy-side-effects/images/homeopathic-pills-hand.webp" alt="Homeopathy Side Effects: What&#039;s Real, What&#039;s Not" width="1200" height="900"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy Side Effects: What&#039;s Real, What&#039;s Not</h2>
+          <p>&quot;Homeopathy has no side effects&quot; is a sales line, not a fact. But the real risks sit somewhere most people never look. Three things can genuinely…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/crataegus-oxyacantha-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/crataegus-oxyacantha-uses/images/crataegus-hawthorn-berries.webp" alt="Crataegus Oxyacantha Q, 30, 200: Uses, Dosage, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Crataegus Oxyacantha Q, 30, 200: Uses, Dosage, Side Effects</h2>
+          <p>Crataegus oxyacantha, prepared from hawthorn, is used in homeopathy as a heart remedy — classically for a weak, irregular or feeble pulse,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/selenium-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Selenium Metallicum 30: Uses, Dose, Side Effects" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Selenium Metallicum 30: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Homeopathic Selenium (Selenium metallicum) is made from the element selenium and sold mostly as 30C, 200C and 1M pellets. Classically…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/muira-puama-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Muira Puama Q Uses: Libido, Dose, Side Effects" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Muira Puama Q Uses: Libido, Dose, Side Effects</h2>
+          <p>Short answer: Muira puama (&quot;potency wood,&quot; Ptychopetalum) is an Amazon shrub whose bark and root are used in Brazilian folk medicine as a libido and…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/rauwolfia-serpentina-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/rauwolfia-serpentina-uses/images/rauwolfia-bp-cuff-sarpagandha.webp" alt="Rauwolfia Serpentina Q: BP, Drops, Real Risks" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Rauwolfia Serpentina Q: BP, Drops, Real Risks</h2>
+          <p>Rauwolfia serpentina (sarpagandha, Indian snakeroot) is sold in Indian homeopathy shops as mother tincture for blood pressure. The plant’s alkaloid…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/conium-maculatum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/conium-maculatum-uses/images/conium-maculatum-stem-globules.webp" alt="Conium 30 Uses: Vertigo, Hard Glands, Hemlock Risk" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Conium 30 Uses: Vertigo, Hard Glands, Hemlock Risk</h2>
+          <p>Conium 30 is the usual home potency of poison hemlock (Conium maculatum). Homeopaths classically give it for vertigo worse on turning in bed or…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/agnus-castus-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/agnus-castus-uses/images/agnus-chasteberry-calendar-globules.webp" alt="Agnus Castus 30 and Q Uses: Dose, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Agnus Castus 30 and Q Uses: Dose, Side Effects</h2>
+          <p>Short answer: Agnus castus is the homeopathic name for Vitex agnus-castus, the chaste tree. Classical materia medica gives it for low or lost sexual…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-viral-fever-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-viral-fever-with-homeopathy/images/viral-fever-thermometer-water.webp" alt="Homeopathic Medicine for Viral Fever: Tests, Red Flags" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for Viral Fever: Tests, Red Flags</h2>
+          <p>Homeopathic medicine for viral fever is a pattern language — sudden panic after a chill (Aconite(/blog/aconitum-napellus-uses)), heavy drowsy flu…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/sulphur-homeopathic-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/sulphur-homeopathic-uses/images/sulphur-yellow-powder-globules.webp" alt="Sulphur 30 Uses: Heat Itch, Skin Picture, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Sulphur 30 Uses: Heat Itch, Skin Picture, Side Effects</h2>
+          <p>Sulphur 30 is the usual home potency of elemental sulphur (Hahnemann’s Sulphur). Homeopaths classically give it for burning itch worse from heat and…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-constipation-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-constipation-with-homeopathy/images/how-to-treat-constipation-with-homeopathy.webp" alt="Homeopathic Medicine for Constipation: Honest Guide" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for Constipation: Honest Guide</h2>
+          <p>Homeopathic medicine for constipation is chosen on the stool picture — Nux, Bryonia, Alumina, Opium or Silicea — not as a permanent cure. Most…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/carica-papaya-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Carica Papaya Q: Uses, Dose, Side Effects, Dengue Facts" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Carica Papaya Q: Uses, Dose, Side Effects, Dengue Facts</h2>
+          <p>Short answer: Carica papaya (papaya) is a minor homeopathic remedy, classically given for weak, sluggish digestion, for intestinal worms in older…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/colocynthis-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/colocynthis-uses/images/colocynthis-heating-pad-globules.webp" alt="Colocynthis 30 Uses: Colic Better Bending, Sciatica" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Colocynthis 30 Uses: Colic Better Bending, Sciatica</h2>
+          <p>Colocynthis 30 is the usual home potency of bitter apple (Citrullus colocynthis). Homeopaths classically give it for cutting abdominal colic relieved…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/opium-homeopathic-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/opium-homeopathic-uses/images/opium-poppy-pods-globules.webp" alt="Opium 30 and 200 Homeopathic: Uses, Dose, Side Effects" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Opium 30 and 200 Homeopathic: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Homeopathic Opium is made from the dried latex of the opium poppy (Papaver somniferum) and is sold in India mostly as 30C or 200C…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-neck-pain-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-neck-pain-with-homeopathy/images/neck-pain-monitor-at-eye-level.webp" alt="Homeopathic Medicine for Neck Pain: Rhus or Bryonia" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathic Medicine for Neck Pain: Rhus or Bryonia</h2>
+          <p>Homeopathic medicine for neck pain is chosen on what motion does — Rhus tox when it is stiff then eases on movement, Bryonia when the slightest turn…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/colchicum-autumnale-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/colchicum-autumnale-uses/images/colchicum-autumn-crocus-globules.webp" alt="Colchicum 30: Gout Picture vs Autumn Crocus Poison" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Colchicum 30: Gout Picture vs Autumn Crocus Poison</h2>
+          <p>Colchicum autumnale 30 is the usual home potency of autumn crocus. Homeopaths classically give it for a gouty, extremely sensitive joint and nausea…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/kali-sulphuricum-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Kali Sulphuricum 6X: Uses, Dose, Side Effects" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Kali Sulphuricum 6X: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Kali sulphuricum (Kali sulph) is potassium sulphate, one of Schüssler&#039;s twelve biochemic tissue salts, sold as lactose tablets (3X, 6X,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/cimicifuga-racemosa-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/cimicifuga-racemosa-uses/images/cimicifuga-black-cohosh-fan-globules.webp" alt="Cimicifuga Racemosa 30 and Q: Uses, Dose, Risks" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Cimicifuga Racemosa 30 and Q: Uses, Dose, Risks</h2>
+          <p>Short answer: Cimicifuga racemosa (also written Actaea racemosa, black cohosh) is classically given in homeopathy for deep muscular and neuralgic…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-sleepiness-and-laziness-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-sleepiness-and-laziness-with-homeopathy/images/daytime-sleepiness-desk-clock.webp" alt="Homeopathy for Sleepiness: Apnoea, Thyroid, Pictures" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Sleepiness: Apnoea, Thyroid, Pictures</h2>
+          <p>Homeopathic medicine for sleepiness is chosen on why you cannot stay awake — a short night, a blocked airway, a low thyroid, a low mood — not as a…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/coffea-cruda-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/coffea-cruda-uses/images/coffea-cruda-beans-globules.webp" alt="Coffea Cruda 30 Uses: Sleepless Ideas, Not Caffeine" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Coffea Cruda 30 Uses: Sleepless Ideas, Not Caffeine</h2>
+          <p>Coffea cruda 30 is the usual home potency of unroasted coffee. Homeopaths classically give it when the mind is too awake — ideas crowd, good news or…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-asthma-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-asthma-with-homeopathy/images/how-to-treat-asthma-with-homeopathy.png" alt="How To Treat Asthma With Homeopathy?"></div>
+        <div class="blog-card-body">
+          <h2>How To Treat Asthma With Homeopathy?</h2>
+          <p>Summary: Homeopathy treatment for Asthma offers natural remedies to alleviate symptoms, strengthen the body’s defenses, and address underlying…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/allium-cepa-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/allium-cepa-uses/images/allium-cepa-onion-tissues-globules.webp" alt="Allium Cepa 30 Uses: Hay Fever, Acrid Colds, Safety" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Allium Cepa 30 Uses: Hay Fever, Acrid Colds, Safety</h2>
+          <p>Allium cepa 30 is the usual home potency of onion. Homeopaths classically give it for acrid, excoriating nasal discharge with bland tears, worse in a…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/lachesis-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/lachesis-uses/images/lachesis-globules-tight-collar.webp" alt="Lachesis 30 Uses: Flushes, Left Throat, Tight Collar" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Lachesis 30 Uses: Flushes, Left Throat, Tight Collar</h2>
+          <p>Lachesis 30 is the usual home potency of Lachesis muta (bushmaster) venom. Homeopaths classically give it for left-sided complaints that are worse…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/cinchona-officinalis-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/cinchona-officinalis-uses/images/cinchona-bark-and-globules.webp" alt="Cinchona (China) 30: Weakness After Fluids, Not Malaria" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Cinchona (China) 30: Weakness After Fluids, Not Malaria</h2>
+          <p>Cinchona officinalis 30 — labelled China, China off., or Cinchona — is the usual home potency of cinchona bark. Homeopaths classically give it for…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/garcinia-cambogia-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/garcinia-cambogia-uses/images/homoeokure-homeopathy.webp" alt="Garcinia Cambogia Q and 30 Uses: Dose, Side Effects" width="1200" height="200"></div>
+        <div class="blog-card-body">
+          <h2>Garcinia Cambogia Q and 30 Uses: Dose, Side Effects</h2>
+          <p>Short answer: Garcinia cambogia (Garcinia gummi-gutta, Malabar tamarind) is a sour tropical fruit whose rind contains hydroxycitric acid (HCA). It is…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-premature-grey-hair-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="How To Treat Premature Grey Hair With Homeopathy?" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>How To Treat Premature Grey Hair With Homeopathy?</h2>
+          <p>Summary: Homeopathic treatment for premature grey hair uses natural remedies like Phosphoric Acid, Lycopodium, and Natrum Mur to address underlying…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/passiflora-incarnata-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/passiflora-incarnata-uses/images/passiflora-passionflower-tea-globules.webp" alt="Passiflora Incarnata Q vs 30C: Sleep, Dose, Safety" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Passiflora Incarnata Q vs 30C: Sleep, Dose, Safety</h2>
+          <p>Passiflora incarnata is passionflower. In shops you will find herbal tea, standardised extract, mother tincture (Q) and 30C globules under the same…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/swertia-chirata-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Swertia Chirata Q Uses: Dose, Side Effects, Evidence" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Swertia Chirata Q Uses: Dose, Side Effects, Evidence</h2>
+          <p>Short answer: Swertia chirata (chirata, chirayita, chiretta) is an intensely bitter Himalayan herb. Ayurveda and homeopathy classically use it as a…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/chelidonium-majus-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/chelidonium-majus-uses/images/chelidonium-celandine-heat-pad.webp" alt="Chelidonium Majus 30 &amp; Q: Uses, Side Effects, Liver Risk" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Chelidonium Majus 30 &amp; Q: Uses, Side Effects, Liver Risk</h2>
+          <p>Short answer: Chelidonium majus (greater celandine) is a classical homeopathic remedy for a right-sided liver and gallbladder picture: constant pain…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/cina-homeopathic-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/cina-homeopathic-uses/images/cina-artemisia-globules.webp" alt="Cina 30 Uses: Irritable Child Picture, Dose, Risks" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Cina 30 Uses: Irritable Child Picture, Dose, Risks</h2>
+          <p>Cina is prepared from the unripe flower heads of Artemisia cina (Levant wormseed). The classical picture is an irritable child who wants to be…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/berberis-vulgaris-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/berberis-vulgaris-uses/images/berberis-vulgaris-barberry-globules.webp" alt="Berberis Vulgaris 30: Kidney Pain vs Berberine Tincture" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Berberis Vulgaris 30: Kidney Pain vs Berberine Tincture</h2>
+          <p>Berberis vulgaris 30 is the usual home potency of barberry. Homeopaths classically give it for kidney and ureter pain that radiates — bubbling,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-throat-infection-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-throat-infection-with-homeopathy/images/throat-infection-water-thermometer.webp" alt="Homeopathy for Throat Infection: Test, Not Belladonna" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Throat Infection: Test, Not Belladonna</h2>
+          <p>Homeopathic medicine for throat infection is chosen on the throat picture — Belladonna when it is sudden, hot and red, Mercurius when saliva is…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-muscle-spasms-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-muscle-spasms-with-homeopathy/images/muscle-spasms-water-banana.webp" alt="Homeopathy for Muscle Spasms: Pictures, Not a Cramp Drug" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Muscle Spasms: Pictures, Not a Cramp Drug</h2>
+          <p>Homeopathic medicine for muscle spasms is chosen on the cramp’s shape — Magnesia phosphorica when warmth and pressure ease a writer’s or night calf…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/bellis-perennis-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/bellis-perennis-uses/images/bellis-perennis-daisies-globules.webp" alt="Bellis Perennis 30: Deep Bruises After Surgery, Safety" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Bellis Perennis 30: Deep Bruises After Surgery, Safety</h2>
+          <p>Bellis perennis 30 is the usual home potency of the English daisy. Homeopaths classically give it for deeper, pelvic, or after-surgery bruising — the…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/azadirachta-indica-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Azadirachta Indica Q: Neem Uses, Dose, Risks" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Azadirachta Indica Q: Neem Uses, Dose, Risks</h2>
+          <p>Short answer: Azadirachta indica is neem (older books: Melia azadirachta, margosa). The classical homeopathic tincture is made from the bark, not…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/calcarea-phosphorica-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/calcarea-phosphorica-uses/images/calcarea-phosphorica-tablets.webp" alt="Calcarea Phosphorica 6X: Growing Pains, Not Calcium" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Calcarea Phosphorica 6X: Growing Pains, Not Calcium</h2>
+          <p>Calcarea phosphorica 6X is the biochemic and homeopathic preparation of calcium phosphate, Schüssler’s tissue salt No. 2. It is classically used for…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/thuja-occidentalis-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/thuja-occidentalis-uses/images/thuja-arborvitae-globules.webp" alt="Thuja Occidentalis 30: Warts Picture, Thujone Risk" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Thuja Occidentalis 30: Warts Picture, Thujone Risk</h2>
+          <p>Thuja occidentalis 30 is the usual home potency of Thuja occidentalis (eastern white cedar, arborvitae). Homeopaths classically give it for warts,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-sciatica-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-sciatica-with-homeopathy/images/sciatica-pt-mat-band.webp" alt="Homeopathy for Sciatica: Pictures, Not a Disc Drug" width="1200" height="800"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Sciatica: Pictures, Not a Disc Drug</h2>
+          <p>Homeopathic medicine for sciatica is chosen on how the leg pain behaves — Colocynthis when it is violent, better doubling up, Rhus tox when it eases…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/asafoetida-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Asafoetida (Hing) 30 and Q: Uses, Dose, Side Effects" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Asafoetida (Hing) 30 and Q: Uses, Dose, Side Effects</h2>
+          <p>Short answer: Homeopathic Asafoetida is made from the gum-resin of Ferula assa-foetida, the plant behind kitchen hing, and is sold in India as 30C…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/kalmegh-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/img/main_cover_image.webp" alt="Kalmegh Q Uses: Fever, Liver, Dose, Side Effects" width="1024" height="683"></div>
+        <div class="blog-card-body">
+          <h2>Kalmegh Q Uses: Fever, Liver, Dose, Side Effects</h2>
+          <p>Short answer: Kalmegh is Andrographis paniculata, an intensely bitter Indian herb traditionally used for fevers, weak digestion and &quot;liver&quot;…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/justicia-adhatoda-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/justicia-adhatoda-uses/images/justicia-adhatoda-vasaka-leaves.webp" alt="Justicia Adhatoda Q: Cough, Dose and Pregnancy Risk" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Justicia Adhatoda Q: Cough, Dose and Pregnancy Risk</h2>
+          <p>Justicia adhatoda (vasaka, Malabar nut) is classically given for acute catarrh of the chest — a dry, paroxysmal cough from the sternum, sneezing with…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-ear-infection-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-ear-infection-with-homeopathy/images/ear-infection-thermometer-nightstand.webp" alt="Homeopathy for Ear Infection: Wait, Don’t Put Q In" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Ear Infection: Wait, Don’t Put Q In</h2>
+          <p>Homeopathic medicine for ear infection is chosen on the child’s picture — Belladonna when it is sudden, hot and throbbing, Chamomilla when pain is…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/arnica-montana-uses">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/arnica-montana-uses/images/arnica-montana-flowers-ice-globules.webp" alt="Arnica Montana 30 Uses: Bruises vs Toxic Herb, Safety" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Arnica Montana 30 Uses: Bruises vs Toxic Herb, Safety</h2>
+          <p>Arnica montana 30 is the usual home potency of leopard’s bane. Homeopaths classically give it after blunt trauma: the part feels bruised and beaten,…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-adhd-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-adhd-with-homeopathy/images/adhd-timer-homework-desk.webp" alt="Homeopathy for ADHD: Behaviour First, Not Stramonium" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for ADHD: Behaviour First, Not Stramonium</h2>
+          <p>Homeopathic medicine for ADHD is sold as Stramonium, Hyoscyamus, Cina or “calm drops.” ADHD is a clinical diagnosis treated with behaviour therapy…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/how-to-treat-hyperpigmentation-with-homeopathy">
+        <div class="blog-card-img"><img loading="lazy" decoding="async" src="/blog/how-to-treat-hyperpigmentation-with-homeopathy/images/hyperpigmentation-tinted-spf-hat.webp" alt="Homeopathy for Hyperpigmentation: SPF Before Sepia" width="1200" height="675"></div>
+        <div class="blog-card-body">
+          <h2>Homeopathy for Hyperpigmentation: SPF Before Sepia</h2>
+          <p>Homeopathic medicine for hyperpigmentation is chosen on the person’s picture — Sepia when pigmentation sits with hormonal, dragged fatigue — not as a…</p>
+          <div class="blog-card-meta">Aug 26, 2026</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+
+
+
+<footer class="footer wc-footer" role="contentinfo">
+  <div class="wc-footer__inner">
+    <nav class="wc-footer__grid" aria-label="Footer">
+
+      <div class="wc-footer__col wc-footer__col--brand">
+        <button type="button" class="wc-footer__toggle" aria-expanded="true">HomoeoKure™</button>
+        <div class="wc-footer__panel">
+          <h3 class="wc-footer__col-title">HomoeoKure™ Homeopathy</h3>
+          <p class="wc-footer__brand-text">
+            Trusted homeopathy clinics in Kanpur and Noida offering in-clinic and online treatment for piles, arthritis, skin, thyroid, PCOD and chronic illnesses across India.
+          </p>
+          <ul class="wc-footer__contact">
+            <li>
+              <a href="/contact" target="_blank" rel="noopener noreferrer">
+                <i class="fa fa-map-marker" aria-hidden="true"></i> Kanpur &amp; Noida · HQ: 3/84 F Block, Panki, Kanpur, UP 208020
+              </a>
+            </li>
+            <li class="wc-footer__hours">
+              <i class="fa fa-clock-o" aria-hidden="true"></i> Tue–Sun · 10 AM – 9 PM (Mon closed)
+            </li>
+            <li>
+              <a href="tel:9236828373">
+                <i class="fa fa-phone" aria-hidden="true"></i> +91 9236828373              </a>
+            </li>
+            <li>
+              <a href="/contact">
+                <i class="fa fa-envelope" aria-hidden="true"></i> info@homoeokure.in
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="wc-footer__col">
+        <button type="button" class="wc-footer__toggle" aria-expanded="false">Treatments</button>
+        <h3 class="wc-footer__col-title">Treatments</h3>
+        <div class="wc-footer__panel">
+          <ul class="wc-footer__links">
+                        <li><a href="/arthritis-homeopathy">Joint &amp; Arthritis</a></li>
+                        <li><a href="/pcos-pcod-homeopathy">Women's Health / PCOD</a></li>
+                        <li><a href="/erectile-dysfunction-homeopathy">Men's Health</a></li>
+                        <li><a href="/piles-homeopathy">Piles, Fissure &amp; Fistula</a></li>
+                        <li><a href="/gastric-troubles-homeopathy">Digestive &amp; Liver</a></li>
+                        <li><a href="/kidney-stone-homeopathy">Kidney &amp; Urinary</a></li>
+                        <li><a href="/hi/migraine">Migraine &amp; Headache</a></li>
+                        <li><a href="/anxiety_diseases">Brain &amp; Mental Wellness</a></li>
+                        <li><a href="/eczema-homeopathy">Skin &amp; Hair</a></li>
+                        <li><a href="/hi/allergic-rhinitis">Allergy &amp; Respiratory</a></li>
+                        <li><a href="/homeopathy-departments">All Conditions We Treat</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="wc-footer__col">
+        <button type="button" class="wc-footer__toggle" aria-expanded="false">Company</button>
+        <h3 class="wc-footer__col-title">Company</h3>
+        <div class="wc-footer__panel">
+          <ul class="wc-footer__links">
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="#lead-form">Book Appointment</a></li>
+            <li><a href="/doctors">Our Doctors</a></li>
+            <li><a href="https://forms.gle/ur1APuAxpCkAn2i89" target="_blank" rel="noopener noreferrer">Careers</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="wc-footer__col">
+        <button type="button" class="wc-footer__toggle" aria-expanded="false">Policy</button>
+        <h3 class="wc-footer__col-title">Policy</h3>
+        <div class="wc-footer__panel">
+          <ul class="wc-footer__links">
+            <li><a href="/terms">Terms of Service</a></li>
+            <li><a href="/refund">Return &amp; Refund Policy</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="wc-footer__col">
+        <button type="button" class="wc-footer__toggle" aria-expanded="false">Patient Care</button>
+        <h3 class="wc-footer__col-title">Patient Care</h3>
+        <div class="wc-footer__panel">
+          <ul class="wc-footer__links">
+            <li><a href="/homeopathy-departments">Conditions We Treat</a></li>
+            <li><a href="/medical-store">Medical Store</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </nav>
+
+    <div class="wc-footer__connect">
+      <div class="wc-footer__connect-copy">
+        <span class="wc-footer__eyebrow">Connect with us</span>
+        <p class="wc-footer__connect-text">Follow HomoeoKure for health tips, patient stories &amp; clinic updates.</p>
+      </div>
+      <ul class="wc-footer__social" aria-label="Social media">
+        <li>
+          <a href="/contact" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <i class="fa fa-facebook" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="/contact" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="fa fa-instagram" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.youtube.com/channel/UCD_SOXTnuzzLsMKk3kcvnzA" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <i class="fa fa-youtube" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="/contact" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="wc-footer__legal">
+      <p style="margin:0;">&copy; 2026 HomoeoKure™ Homeopathy. All rights reserved.</p>
+      <p style="margin:0;">
+        <a href="/terms">Terms</a> ·
+        <a href="/privacy">Privacy</a> ·
+        <a href="/refund">Refunds</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="fixed_footer" style="padding:2px;">
+    <a href="tel:9236828373" class="call_now_image" id="call_now_button">
+      <img src="/img/call_now.webp" height="50" width="150" loading="lazy" decoding="async" alt="Call HomoeoKure now">
+    </a>
+      </div>
+
+    <div class="fixed_footer_main">
+    <a href="tel:9236828373">
+      <img src="/images/uploads/17269054974237405.png" width="95" height="120" loading="lazy" decoding="async" alt="Call HomoeoKure doctor">
+    </a>
+  </div>
+  </footer>
+
+</body>
+</html>
