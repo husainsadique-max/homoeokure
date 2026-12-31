@@ -1,9 +1,9 @@
 <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M14 10C14 10 10 16 10 24C10 32 14 38 14 38H34C34 38 38 32 38 24C38 16 34 10 34 10H14Z" fill="#FF9800" fill-opacity="0.2"/>
-<path d="M15 12C15 12 12 17 12 24C12 31 15 36 15 36H33C33 36 36 31 36 24C36 17 33 12 33 12H15Z" stroke="#FF9800" stroke-width="2" fill="none"/>
-<circle cx="20" cy="20" r="3.2" fill="#FF9800"/>
-<circle cx="28.5" cy="18.5" r="2.6" fill="#FF9800"/>
-<circle cx="24" cy="27" r="3.5" fill="#FF9800"/>
-<circle cx="30" cy="28" r="2.2" fill="#FF9800"/>
-<circle cx="18" cy="29.5" r="2" fill="#FF9800"/>
+<path d="M14 10C14 10 10 16 10 24C10 32 14 38 14 38H34C34 38 38 32 38 24C38 16 34 10 34 10H14Z" fill="#05a103" fill-opacity="0.2"/>
+<path d="M15 12C15 12 12 17 12 24C12 31 15 36 15 36H33C33 36 36 31 36 24C36 17 33 12 33 12H15Z" stroke="#05a103" stroke-width="2" fill="none"/>
+<circle cx="20" cy="20" r="3.2" fill="#05a103"/>
+<circle cx="28.5" cy="18.5" r="2.6" fill="#05a103"/>
+<circle cx="24" cy="27" r="3.5" fill="#05a103"/>
+<circle cx="30" cy="28" r="2.2" fill="#05a103"/>
+<circle cx="18" cy="29.5" r="2" fill="#05a103"/>
 </svg>
