@@ -12,10 +12,16 @@
 
   function getFieldLabel(field) {
     if (field.type === "checkbox" || field.type === "radio") {
-      var group = field.closest(".hero-form-group, .form-group, .col-sm-12");
+      var group = field.closest(".hero-form-group, .form-group, .col-sm-12, .rv-sym-grid");
       if (group) {
-        var groupLabel = group.querySelector("label.main_lebel");
+        var groupLabel = group.querySelector("label.main_lebel, .rv-sym-label");
         if (groupLabel) return groupLabel.textContent.trim();
+
+        var parent = group.parentElement;
+        if (parent) {
+          groupLabel = parent.querySelector(".rv-sym-label");
+          if (groupLabel) return groupLabel.textContent.trim();
+        }
       }
     }
 
@@ -29,7 +35,7 @@
 
     var group = field.closest(".hero-form-group, .form-group, .col-sm-12");
     if (group) {
-      var label = group.querySelector("label.main_lebel, label");
+      var label = group.querySelector("label.main_lebel, .rv-sym-label, label");
       if (label) return label.textContent.trim();
     }
 
