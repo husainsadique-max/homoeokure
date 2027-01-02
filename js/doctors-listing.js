@@ -1,15 +1,6 @@
 (function () {
   "use strict";
 
-  function cleanName(value) {
-    return String(value || "")
-      .replace(/Dr\.?\s+(?:Deeksha|Srishti|Preksha|Shristy|Shashank)\s+Katiyar/gi, "HomoeoKure Doctor")
-      .replace(/(?:Deeksha|Srishti|Preksha|Shristy|Shashank)\s+Katiyar/gi, "HomoeoKure Doctor")
-      .replace(/Dr\.?\s+Katiyar/gi, "the doctor")
-      .replace(/Katiyar's/gi, "the doctor's")
-      .replace(/Katiyar/gi, "Team Member");
-  }
-
   function createCard(doctor) {
     var profileUrl = doctor.profile_url || "";
     var card = document.createElement(profileUrl ? "a" : "article");
@@ -22,7 +13,7 @@
     image.loading = "lazy";
     image.decoding = "async";
     image.src = doctor.photo_url || "";
-    image.alt = cleanName(doctor.photo_alt || doctor.name || "Doctor");
+    image.alt = doctor.photo_alt || doctor.name || "Doctor";
     image.width = 400;
     image.height = 500;
     photo.appendChild(image);
@@ -31,7 +22,7 @@
     body.className = "wc-doc-body";
     var name = document.createElement("span");
     name.className = "wc-doc-name";
-    name.textContent = cleanName(doctor.name || "");
+    name.textContent = doctor.name || "";
     var qualification = document.createElement("span");
     qualification.className = "wc-doc-qual";
     qualification.textContent = doctor.qualification || "";

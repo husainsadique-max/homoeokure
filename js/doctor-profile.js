@@ -5,25 +5,16 @@
   var root = document.getElementById("doctor-profile");
   if (!root || !window.HomoeoKureDoctors) return;
 
-  function cleanText(value) {
-    return String(value || "")
-      .replace(/Dr\.?\s+(?:Deeksha|Srishti|Preksha|Shristy|Shashank)\s+Katiyar/gi, "HomoeoKure Doctor")
-      .replace(/(?:Deeksha|Srishti|Preksha|Shristy|Shashank)\s+Katiyar/gi, "HomoeoKure Doctor")
-      .replace(/Dr\.?\s+Katiyar/gi, "the doctor")
-      .replace(/Katiyar's/gi, "the doctor's")
-      .replace(/Katiyar/gi, "Team Member");
-  }
-
   function text(value) {
-    return cleanText(value);
+    return value || "";
   }
 
   function split(value) {
-    return cleanText(value).split("|").map(function (item) { return item.trim(); }).filter(Boolean);
+    return String(value || "").split("|").map(function (item) { return item.trim(); }).filter(Boolean);
   }
 
   function paragraphs(value) {
-    return cleanText(value).split("||").map(function (item) { return item.trim(); }).filter(Boolean);
+    return String(value || "").split("||").map(function (item) { return item.trim(); }).filter(Boolean);
   }
 
   function setText(selector, value) {
@@ -65,7 +56,7 @@
   }
 
   function renderDoctor(doctor) {
-    document.title = cleanText(doctor.name) + " – HomoeoKure Homeopathy";
+    document.title = doctor.name + " – HomoeoKure Homeopathy";
     setText("#profile-name", doctor.name);
     setText("#profile-role", doctor.role);
     setText("#profile-location", doctor.location || "Kanpur");
