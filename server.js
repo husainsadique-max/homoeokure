@@ -16,6 +16,14 @@ const types = {
 
 http.createServer((request, response) => {
   const requestPath = request.url.split("?")[0];
+  const doctorRoute = requestPath.match(/^\/doctor\/([A-Za-z0-9-]+)$/);
+  if (doctorRoute) {
+    response.writeHead(302, {
+      "Location": "/doctor-profile.html?slug=" + encodeURIComponent(doctorRoute[1])
+    });
+    response.end();
+    return;
+  }
   if (requestPath === "/api/doctors") {
     const query = url.parse(request.url, true).query;
     const sheetId = query.sheetId || "";
