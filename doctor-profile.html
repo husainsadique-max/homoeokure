@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Doctor Profile – HomoeoKure Homeopathy</title>
+  <link rel="canonical" href="./doctor-profile.html">
+  <style>
+    *{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#0a2240;background:#fff}.container{max-width:1160px;margin:auto;padding:0 20px}.site-header{border-bottom:1px solid #edf0f5;background:#fff}.site-header .container{height:78px;display:flex;align-items:center;justify-content:space-between}.site-header img{height:48px;width:auto}.site-header nav a{margin-left:22px;color:#0a2240;text-decoration:none;font-weight:700}.hero{padding:64px 0;background:#f9f7f7}.hero-grid{display:grid;grid-template-columns:360px 1fr;gap:54px;align-items:center}.photo{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;background:#edf0f5}.eyebrow{color:#05a103;font-weight:700}.role{font-size:20px;color:#48505c}.qual{display:inline-block;margin:12px 0;padding:7px 14px;border-radius:999px;background:#f5fbff;border:1px solid #e3eef8}.lede{font-size:18px;line-height:1.7}.tags,.expertise,.honours{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:24px 0}.tags li,.expertise li,.honours li{padding:8px 13px;border-radius:999px;background:#edf7ff}.stats{display:flex;gap:18px;flex-wrap:wrap;margin-top:28px}.stat{min-width:130px;padding:16px;border-radius:14px;background:#fff}.stat b,.stat span{display:block}.stat b{font-size:20px}.stat span{margin-top:5px;color:#48505c}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:13px 18px;border-radius:999px;text-decoration:none;font-weight:700;background:#05a103;color:#fff}.btn.secondary{background:#0a2240}.section{padding:66px 0}.section.alt{background:#f9f7f7}.section h2{font-size:34px}.bio{font-size:17px;line-height:1.8}.bio p{margin:0 0 18px}.expertise{display:grid;grid-template-columns:repeat(3,1fr)}.expertise li{border-radius:14px;background:#fff;border:1px solid #edf0f5}.honours li{border-radius:14px}.cta{padding:36px;background:#0a2240;color:#fff;border-radius:22px}.cta h2{margin-top:0}.cta .btn{background:#e65100}.footer{padding:28px 0;background:#07182d;color:#fff;text-align:center}.error{padding:80px 20px;text-align:center}.linkedin[hidden]{display:none}@media(max-width:767px){.hero-grid{grid-template-columns:1fr}.photo{max-width:360px}.site-header nav{display:none}.expertise{grid-template-columns:1fr}.section h2{font-size:28px}}
+  </style>
+</head>
+<body>
+  <header class="site-header"><div class="container"><a href="./index.html"><img src="./img/logo.png" alt="HomoeoKure Homeopathy"></a><nav><a href="./index.html">Home</a><a href="./doctors">Doctors</a><a href="./contact">Contact</a></nav></div></header>
+  <main id="doctor-profile" hidden>
+    <section class="hero"><div class="container hero-grid"><img id="profile-photo" class="photo" src="" alt=""><div><span class="eyebrow">HomoeoKure Homeopathy &bull; <span id="profile-location"></span></span><h1 id="profile-name"></h1><p class="role" id="profile-role"></p><span class="qual" id="profile-qualification"></span><p class="lede" id="profile-lede"></p><ul class="tags" id="profile-specialties"></ul><div class="stats" id="profile-stats"></div><div class="actions"><a class="btn" href="#lead-form">Book Appointment</a><a id="profile-call" class="btn secondary" href="tel:">Call Now</a><a id="profile-linkedin" class="linkedin" href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></div></div></section>
+    <section class="section alt"><div class="container"><h2 id="profile-bio-heading"></h2><div class="bio" id="profile-bio"></div></div></section>
+    <section class="section"><div class="container"><h2 id="profile-expertise-heading"></h2><ul class="expertise" id="profile-expertise"></ul></div></section>
+    <section class="section alt" id="profile-honours-section"><div class="container"><h2>International Honours</h2><ul class="honours" id="profile-honours"></ul></div></section>
+    <section class="section"><div class="container"><div class="cta"><h2 id="profile-cta-heading"></h2><p id="profile-cta-text"></p><div class="actions"><a class="btn" href="#lead-form">Book Appointment</a><a id="profile-cta-call" class="btn secondary" href="tel:">Call Now</a></div></div></div></section>
+  </main>
+  <footer class="footer">HomoeoKure Homeopathy</footer>
+  <script src="./js/doctors-sheet.js"></script>
+  <script src="./js/doctor-profile.js"></script>
+</body>
+</html>
