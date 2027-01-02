@@ -60,7 +60,7 @@
 
   async function loadDoctors() {
     var apiUrl = "/api/doctors?sheetId=" + encodeURIComponent(config.sheetId) + "&gid=" + encodeURIComponent(config.gid);
-    var directUrl = "https://docs.google.com/spreadsheets/d/" + config.sheetId + "/export?format=csv&gid=" + config.gid;
+    var directUrl = "https://docs.google.com/spreadsheets/d/" + config.sheetId + "/gviz/tq?tqx=out:csv&gid=" + config.gid;
     var text;
     try {
       text = await fetchText(apiUrl);
