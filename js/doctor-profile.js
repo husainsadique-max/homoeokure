@@ -102,7 +102,7 @@
     if (!doctor) throw new Error("Doctor not found");
     renderDoctor(doctor);
   }).catch(function () {
-    var staticPage = "./doctor/" + encodeURIComponent(slug);
+    var staticPage = "./doctor/" + encodeURIComponent(slug) + "?fallback=1";
     if (slug) window.location.replace(staticPage);
     else window.location.replace("./doctors");
   });

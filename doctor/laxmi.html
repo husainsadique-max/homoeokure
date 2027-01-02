@@ -2,6 +2,11 @@
 <html class="no-js" lang="en">
 
 <head>
+<script>
+if (!new URLSearchParams(window.location.search).has("fallback")) {
+  window.location.replace("../doctor-profile.html?slug=laxmi");
+}
+</script>
     <!-- Replaces Modernizr (8.4 KB), whose only remaining job here was dropping
          .no-js. owl.carousel.min.css keys `.no-js .owl-carousel{display:block}`
          off it so carousels stay visible without JS. Must stay inline and
